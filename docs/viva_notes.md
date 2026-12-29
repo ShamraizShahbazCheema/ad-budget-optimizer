@@ -6,7 +6,7 @@
 3. **Metrics.** Google has the best ROAS (5.09). YouTube has the lowest (1.76).
 4. **Engine.** It learns how revenue rises with spend, then gives each Rs. 10,000 to the platform where it adds the most.
 5. **Answer.** Facebook 38%, Google 30%, Instagram 22%, TikTok 5%, YouTube 5%. Expected gain: about 3% over the past split.
-6. **Big Data.** I ran the same job in Pandas, MapReduce and Spark, from 10,000 to 10 million records.
+6. **Big Data.** I ran the same job in Pandas, MapReduce and Spark, from 10,000 to 10 million records. Pandas won up to 1 million. At 10 million, MapReduce (20.5 s) and Pandas (21.2 s) were nearly equal, and Spark took 29.7 s.
 7. **Limitation.** The data is simulated and everything ran on one machine.
 
 ## Likely questions
@@ -19,4 +19,5 @@
 - **What are map, shuffle and reduce?** Map: each worker totals its own part of the file. Shuffle: the same keys go to the same reducer. Reduce: add the totals.
 - **Is this Hadoop?** No. It is my Python version of the model on one machine. Hadoop adds a distributed file system, fault recovery and many machines.
 - **Why can Pandas win on small data?** Starting workers or planning a Spark job costs time. Small files finish before that cost is recovered.
+- **Why was Spark slowest?** Colab gives one machine with 2 cores. Spark still pays for planning and managing tasks, but has no extra machines to gain from. Its gap to Pandas fell from 34 times at 10,000 records to 1.4 times at 10 million.
 - **Then why use Spark?** It handles data larger than memory, spreads work over many machines and recovers from failures.

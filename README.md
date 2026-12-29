@@ -37,12 +37,16 @@ To try another budget, change `BUDGET` in the notebook.
 
 | Records | File size | Pandas | MapReduce | Spark |
 |---:|---:|---:|---:|---:|
-| 10,000 | 0.8 MB | 0.01 s | 0.04 s | Run in Colab |
-| 100,000 | 7.7 MB | 0.08 s | 0.12 s | Run in Colab |
-| 1,000,000 | 77.2 MB | 0.70 s | 0.48 s | Run in Colab |
-| 10,000,000 | 772.2 MB | 7.35 s | 4.41 s | Run in Colab |
+| 10,000 | 0.8 MB | 0.03 s | 0.18 s | 1.12 s |
+| 100,000 | 7.7 MB | 0.14 s | 0.26 s | 1.38 s |
+| 1,000,000 | 77.2 MB | 1.24 s | 1.76 s | 2.88 s |
+| 10,000,000 | 772.2 MB | 21.17 s | 20.45 s | 29.74 s |
 
-Everything runs on one 2-core machine, and every engine must return the same answer. MapReduce is my own Python version of the map, shuffle and reduce steps, not a Hadoop cluster.
+Measured in Google Colab (2 CPU cores, pandas 2.2.3), median of 3 runs. Every engine returned the same answer. Pandas was fastest up to 1 million records. At 10 million, MapReduce was slightly ahead of Pandas. Spark was slowest at every size, because its start-up and planning cost is not recovered on one small machine, but its gap to Pandas fell from about 34 times to 1.4 times.
+
+![Benchmark](charts/05_benchmark.png)
+
+ MapReduce is my own Python version of the map, shuffle and reduce steps, not a Hadoop cluster.
 
 ## Run it
 
@@ -54,6 +58,7 @@ Press the Colab badge, then **Runtime > Run all**. The data is created by the no
 |---|---|
 | `notebooks/` | Full project |
 | `charts/`, `results/` | Charts and tables made by the notebook |
+| `report/` | Two-page project description (PDF) |
 | `data/` | Sample of 1,000 records and the data dictionary |
 | `docs/viva_notes.md` | Presentation and viva notes |
 
