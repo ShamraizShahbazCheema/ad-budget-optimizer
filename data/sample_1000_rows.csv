@@ -1,0 +1,1001 @@
+date,campaign,platform,age,gender,city,device,impressions,clicks,spend,conversions,revenue
+2025-01-01,Clearance,Facebook,25-34,Female,Multan,Mobile,757,5,132.51,0,0
+2025-01-02,Winter Collection,Facebook,18-24,Female,Faisalabad,Mobile,480,6,84.96,0,0
+2025-01-03,Eid Sale,Facebook,25-34,Male,Karachi,Desktop,1015,9,195.78,1,2225
+2025-01-04,Eid Sale,Facebook,35-44,Male,Karachi,Mobile,452,4,85.84,0,0
+2025-01-05,Retargeting,Facebook,35-44,Male,Lahore,Tablet,689,8,158.38,1,1681
+2025-01-06,Brand Awareness,Facebook,55+,Female,Karachi,Mobile,1103,15,217.95,1,1941
+2025-01-07,Clearance,Facebook,18-24,Female,Islamabad,Mobile,1421,23,244.51,0,0
+2025-01-08,Clearance,Facebook,35-44,Female,Lahore,Mobile,2312,22,294.56,3,8402
+2025-01-09,New Arrivals,Facebook,25-34,Female,Faisalabad,Mobile,927,9,163.52,0,0
+2025-01-10,Brand Awareness,Facebook,18-24,Female,Multan,Mobile,510,7,125.19,0,0
+2025-01-11,Retargeting,Facebook,25-34,Female,Islamabad,Mobile,684,6,188.61,1,1462
+2025-01-12,Eid Sale,Facebook,18-24,Female,Faisalabad,Mobile,1331,11,277.26,0,0
+2025-01-13,Brand Awareness,Facebook,35-44,Male,Karachi,Mobile,613,9,123.85,0,0
+2025-01-14,Eid Sale,Facebook,45-54,Male,Islamabad,Mobile,332,2,77.84,0,0
+2025-01-15,Clearance,Facebook,25-34,Female,Faisalabad,Mobile,1234,9,286.34,0,0
+2025-01-16,Eid Sale,Facebook,25-34,Female,Karachi,Desktop,320,2,60.35,0,0
+2025-01-17,Brand Awareness,Facebook,35-44,Female,Islamabad,Mobile,442,4,83.2,0,0
+2025-01-18,New Arrivals,Facebook,25-34,Male,Islamabad,Mobile,555,7,89.75,0,0
+2025-01-19,Winter Collection,Facebook,35-44,Female,Islamabad,Mobile,617,8,122.26,0,0
+2025-01-20,New Arrivals,Facebook,45-54,Male,Lahore,Desktop,422,4,58.94,0,0
+2025-01-21,Eid Sale,Facebook,18-24,Female,Islamabad,Desktop,321,1,52.31,0,0
+2025-01-22,Eid Sale,Facebook,45-54,Male,Faisalabad,Mobile,2013,22,270.23,0,0
+2025-01-23,Clearance,Facebook,18-24,Female,Karachi,Mobile,2209,27,254.24,2,3278
+2025-01-24,Clearance,Facebook,25-34,Female,Karachi,Mobile,773,14,198.21,0,0
+2025-01-25,Clearance,Facebook,25-34,Male,Islamabad,Desktop,384,1,65.25,0,0
+2025-01-26,Winter Collection,Facebook,18-24,Female,Karachi,Mobile,367,5,65.05,0,0
+2025-01-27,Brand Awareness,Facebook,18-24,Male,Islamabad,Mobile,658,4,121.97,0,0
+2025-01-28,Brand Awareness,Facebook,35-44,Female,Islamabad,Mobile,350,4,62.64,0,0
+2025-01-29,Clearance,Facebook,25-34,Male,Lahore,Mobile,152,1,39.14,0,0
+2025-01-30,Clearance,Facebook,55+,Female,Karachi,Mobile,650,7,108.06,0,0
+2025-01-31,Clearance,Facebook,45-54,Male,Karachi,Mobile,250,3,36.88,0,0
+2025-02-01,Winter Collection,Facebook,35-44,Female,Islamabad,Mobile,475,3,95.08,0,0
+2025-02-02,Eid Sale,Facebook,35-44,Female,Islamabad,Desktop,346,5,55.2,0,0
+2025-02-03,Clearance,Facebook,18-24,Female,Karachi,Mobile,532,7,137.05,0,0
+2025-02-04,New Arrivals,Facebook,18-24,Female,Karachi,Mobile,270,5,47.39,0,0
+2025-02-05,Winter Collection,Facebook,25-34,Female,Faisalabad,Mobile,624,4,116.19,0,0
+2025-02-06,New Arrivals,Facebook,35-44,Male,Islamabad,Desktop,1234,20,227.39,0,0
+2025-02-07,Brand Awareness,Facebook,18-24,Female,Multan,Desktop,1256,14,296.33,0,0
+2025-02-08,Brand Awareness,Facebook,18-24,Female,Lahore,Mobile,653,7,113.17,0,0
+2025-02-09,Winter Collection,Facebook,18-24,Female,Faisalabad,Mobile,2138,24,370.12,2,3713
+2025-02-10,New Arrivals,Facebook,25-34,Male,Karachi,Mobile,279,6,80.92,0,0
+2025-02-11,Winter Collection,Facebook,35-44,Male,Karachi,Desktop,224,3,53.52,0,0
+2025-02-12,New Arrivals,Facebook,18-24,Male,Faisalabad,Mobile,262,3,48.24,0,0
+2025-02-13,Winter Collection,Facebook,55+,Female,Lahore,Desktop,356,4,99.92,0,0
+2025-02-14,Winter Collection,Facebook,35-44,Male,Islamabad,Mobile,1561,19,301.85,0,0
+2025-02-15,Brand Awareness,Facebook,45-54,Female,Faisalabad,Mobile,934,12,149.25,1,2224
+2025-02-16,Winter Collection,Facebook,35-44,Male,Multan,Mobile,456,8,78.1,0,0
+2025-02-17,Clearance,Facebook,35-44,Female,Lahore,Desktop,510,4,81.11,0,0
+2025-02-18,Eid Sale,Facebook,18-24,Female,Lahore,Mobile,180,5,45.17,0,0
+2025-02-19,Retargeting,Facebook,25-34,Female,Islamabad,Mobile,288,3,44.47,0,0
+2025-02-20,Retargeting,Facebook,25-34,Male,Faisalabad,Mobile,1246,17,222.37,0,0
+2025-02-21,Winter Collection,Facebook,25-34,Female,Islamabad,Tablet,149,1,31.34,0,0
+2025-02-22,Brand Awareness,Facebook,18-24,Female,Lahore,Mobile,647,8,114.7,1,2085
+2025-02-23,Eid Sale,Facebook,55+,Male,Lahore,Tablet,289,5,63.2,0,0
+2025-02-24,Winter Collection,Facebook,35-44,Male,Multan,Mobile,952,13,134.4,0,0
+2025-02-25,Eid Sale,Facebook,18-24,Male,Lahore,Mobile,541,5,96.32,0,0
+2025-02-26,New Arrivals,Facebook,35-44,Male,Islamabad,Mobile,169,3,31.11,0,0
+2025-02-27,Retargeting,Facebook,18-24,Male,Karachi,Mobile,462,3,69.76,0,0
+2025-02-28,Winter Collection,Facebook,18-24,Male,Islamabad,Mobile,778,12,119.27,0,0
+2025-03-01,Eid Sale,Facebook,18-24,Female,Lahore,Mobile,542,4,112.17,0,0
+2025-03-02,New Arrivals,Facebook,18-24,Female,Islamabad,Mobile,1086,11,277.96,0,0
+2025-03-03,Eid Sale,Facebook,25-34,Female,Islamabad,Mobile,1407,19,199.75,1,3006
+2025-03-04,Eid Sale,Facebook,25-34,Female,Islamabad,Mobile,784,14,123.16,0,0
+2025-03-05,New Arrivals,Facebook,25-34,Female,Karachi,Mobile,99,3,20.84,0,0
+2025-03-06,Winter Collection,Facebook,18-24,Female,Karachi,Desktop,415,5,62.83,0,0
+2025-03-07,Clearance,Facebook,35-44,Male,Karachi,Tablet,387,4,73.52,0,0
+2025-03-08,Eid Sale,Facebook,18-24,Male,Karachi,Mobile,838,14,133.42,2,5694
+2025-03-09,Brand Awareness,Facebook,25-34,Female,Karachi,Mobile,356,6,56.35,0,0
+2025-03-10,Winter Collection,Facebook,18-24,Female,Multan,Mobile,1850,20,304.1,0,0
+2025-03-11,Eid Sale,Facebook,45-54,Male,Faisalabad,Mobile,617,8,86.06,0,0
+2025-03-12,Clearance,Facebook,25-34,Male,Karachi,Mobile,461,5,98.14,0,0
+2025-03-13,Brand Awareness,Facebook,18-24,Male,Lahore,Mobile,637,11,133.93,0,0
+2025-03-14,New Arrivals,Facebook,55+,Male,Lahore,Mobile,604,5,129.03,0,0
+2025-03-15,Brand Awareness,Facebook,25-34,Male,Lahore,Mobile,783,7,151.01,1,2616
+2025-03-16,New Arrivals,Facebook,18-24,Female,Multan,Mobile,426,4,91.92,0,0
+2025-03-17,New Arrivals,Facebook,35-44,Male,Islamabad,Tablet,601,5,84.56,0,0
+2025-03-18,Clearance,Facebook,18-24,Male,Faisalabad,Mobile,382,5,100.11,0,0
+2025-03-19,Brand Awareness,Facebook,25-34,Female,Islamabad,Mobile,1107,11,130.19,0,0
+2025-03-20,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,174,5,46.4,0,0
+2025-03-21,New Arrivals,Facebook,25-34,Female,Multan,Tablet,164,2,47.81,0,0
+2025-03-22,Retargeting,Facebook,25-34,Male,Lahore,Desktop,213,2,28.3,1,4847
+2025-03-23,New Arrivals,Facebook,35-44,Female,Karachi,Mobile,462,1,78.7,0,0
+2025-03-24,New Arrivals,Facebook,55+,Male,Multan,Desktop,81,1,12.98,0,0
+2025-03-25,Retargeting,Facebook,25-34,Male,Islamabad,Mobile,570,5,116.37,0,0
+2025-03-26,New Arrivals,Facebook,18-24,Male,Islamabad,Mobile,601,5,117.43,0,0
+2025-03-27,Clearance,Facebook,18-24,Male,Multan,Desktop,593,8,89.15,0,0
+2025-03-28,Clearance,Facebook,25-34,Male,Lahore,Mobile,315,3,42.76,0,0
+2025-03-29,Brand Awareness,Facebook,35-44,Female,Karachi,Mobile,197,5,47.63,1,1068
+2025-03-30,Eid Sale,Facebook,18-24,Male,Lahore,Mobile,261,1,56.36,0,0
+2025-03-31,Clearance,Facebook,35-44,Female,Lahore,Mobile,203,5,43.02,0,0
+2025-04-01,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,757,9,135.43,0,0
+2025-04-02,Brand Awareness,Facebook,35-44,Male,Lahore,Mobile,155,2,30.43,0,0
+2025-04-03,Eid Sale,Facebook,35-44,Male,Karachi,Desktop,327,6,53.95,0,0
+2025-04-04,Brand Awareness,Facebook,18-24,Male,Islamabad,Desktop,240,2,59.57,0,0
+2025-04-05,Brand Awareness,Facebook,25-34,Male,Islamabad,Desktop,1929,18,374.8,0,0
+2025-04-06,Brand Awareness,Facebook,35-44,Male,Lahore,Desktop,687,6,134.83,0,0
+2025-04-07,Eid Sale,Facebook,25-34,Male,Lahore,Mobile,362,3,79.52,0,0
+2025-04-08,Brand Awareness,Facebook,55+,Female,Islamabad,Mobile,571,12,143.29,0,0
+2025-04-09,Brand Awareness,Facebook,45-54,Male,Lahore,Mobile,1235,14,179.19,1,998
+2025-04-10,Retargeting,Facebook,55+,Male,Faisalabad,Mobile,344,3,43.96,0,0
+2025-04-11,New Arrivals,Facebook,45-54,Male,Faisalabad,Mobile,296,1,71.19,0,0
+2025-04-12,Winter Collection,Facebook,45-54,Female,Faisalabad,Mobile,387,11,85.22,0,0
+2025-04-13,Retargeting,Facebook,25-34,Male,Islamabad,Mobile,464,9,79.04,0,0
+2025-04-14,Brand Awareness,Facebook,18-24,Female,Lahore,Mobile,568,3,119.44,0,0
+2025-04-15,Winter Collection,Facebook,25-34,Female,Islamabad,Mobile,428,5,85.34,0,0
+2025-04-16,New Arrivals,Facebook,25-34,Female,Lahore,Mobile,501,4,86.78,0,0
+2025-04-17,New Arrivals,Facebook,18-24,Female,Lahore,Desktop,407,9,119.74,0,0
+2025-04-18,Brand Awareness,Facebook,18-24,Female,Islamabad,Mobile,526,5,111.48,0,0
+2025-04-19,Eid Sale,Facebook,18-24,Female,Lahore,Mobile,417,2,70.89,0,0
+2025-04-20,Clearance,Facebook,25-34,Male,Karachi,Mobile,210,1,41.25,0,0
+2025-04-21,Clearance,Facebook,35-44,Male,Karachi,Mobile,360,5,80.35,0,0
+2025-04-22,Eid Sale,Facebook,25-34,Male,Lahore,Mobile,574,4,82.81,1,2440
+2025-04-23,Clearance,Facebook,35-44,Male,Lahore,Mobile,732,4,97.28,0,0
+2025-04-24,Eid Sale,Facebook,25-34,Male,Faisalabad,Mobile,863,18,144.79,0,0
+2025-04-25,Retargeting,Facebook,18-24,Female,Karachi,Mobile,1473,13,231.68,0,0
+2025-04-26,New Arrivals,Facebook,25-34,Female,Lahore,Mobile,594,8,131.82,1,1645
+2025-04-27,Brand Awareness,Facebook,35-44,Male,Lahore,Mobile,333,2,80.81,0,0
+2025-04-28,Eid Sale,Facebook,25-34,Female,Faisalabad,Mobile,612,5,108.76,0,0
+2025-04-29,Retargeting,Facebook,18-24,Male,Lahore,Mobile,204,3,46.89,0,0
+2025-04-30,Eid Sale,Facebook,35-44,Female,Lahore,Desktop,804,15,102.09,0,0
+2025-05-01,Winter Collection,Facebook,55+,Female,Karachi,Mobile,452,9,76.56,0,0
+2025-05-02,New Arrivals,Facebook,35-44,Male,Karachi,Mobile,353,5,71.81,0,0
+2025-05-03,Brand Awareness,Facebook,18-24,Male,Islamabad,Mobile,860,16,169.22,0,0
+2025-05-04,New Arrivals,Facebook,25-34,Male,Lahore,Desktop,699,6,143.97,0,0
+2025-05-05,Winter Collection,Facebook,35-44,Male,Karachi,Mobile,966,12,122.11,0,0
+2025-05-06,Winter Collection,Facebook,25-34,Male,Karachi,Desktop,1991,30,352.14,0,0
+2025-05-07,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,614,10,118.0,0,0
+2025-05-08,Winter Collection,Facebook,18-24,Male,Faisalabad,Mobile,350,1,78.4,0,0
+2025-05-09,Eid Sale,Facebook,18-24,Male,Islamabad,Mobile,541,4,80.66,0,0
+2025-05-10,Winter Collection,Facebook,18-24,Male,Lahore,Desktop,419,4,66.66,0,0
+2025-05-11,New Arrivals,Facebook,25-34,Male,Lahore,Mobile,585,15,118.02,1,1441
+2025-05-12,New Arrivals,Facebook,18-24,Female,Multan,Mobile,675,4,96.57,0,0
+2025-05-13,Retargeting,Facebook,25-34,Female,Faisalabad,Mobile,528,4,103.71,0,0
+2025-05-14,New Arrivals,Facebook,35-44,Male,Karachi,Mobile,395,5,64.79,0,0
+2025-05-15,Winter Collection,Facebook,25-34,Male,Faisalabad,Mobile,216,4,52.44,0,0
+2025-05-16,New Arrivals,Facebook,25-34,Male,Islamabad,Mobile,2013,19,247.9,0,0
+2025-05-17,Retargeting,Facebook,35-44,Male,Karachi,Mobile,546,7,64.35,0,0
+2025-05-18,Clearance,Facebook,45-54,Male,Karachi,Mobile,1184,13,300.05,0,0
+2025-05-19,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,536,5,99.45,0,0
+2025-05-20,Winter Collection,Facebook,25-34,Male,Islamabad,Mobile,170,0,26.31,0,0
+2025-05-21,New Arrivals,Facebook,18-24,Female,Faisalabad,Desktop,195,2,46.25,0,0
+2025-05-22,New Arrivals,Facebook,18-24,Male,Karachi,Mobile,657,11,82.0,1,2575
+2025-05-23,Retargeting,Facebook,18-24,Male,Lahore,Mobile,597,11,92.0,0,0
+2025-05-24,Eid Sale,Facebook,35-44,Female,Multan,Mobile,503,3,65.79,0,0
+2025-05-25,New Arrivals,Facebook,35-44,Female,Karachi,Desktop,279,4,91.04,0,0
+2025-05-26,Brand Awareness,Facebook,25-34,Female,Lahore,Mobile,164,1,39.48,0,0
+2025-05-27,Eid Sale,Facebook,45-54,Male,Karachi,Mobile,419,4,107.56,0,0
+2025-05-28,Retargeting,Facebook,18-24,Male,Karachi,Mobile,137,1,29.75,0,0
+2025-05-29,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,303,5,60.9,0,0
+2025-05-30,Retargeting,Facebook,45-54,Male,Karachi,Desktop,710,5,135.85,0,0
+2025-05-31,Eid Sale,Facebook,35-44,Female,Lahore,Desktop,534,7,105.81,0,0
+2025-06-01,Winter Collection,Facebook,45-54,Female,Faisalabad,Mobile,997,13,200.78,0,0
+2025-06-02,Eid Sale,Facebook,18-24,Female,Islamabad,Mobile,634,9,122.79,0,0
+2025-06-03,Clearance,Facebook,55+,Male,Islamabad,Mobile,184,3,35.24,0,0
+2025-06-04,Winter Collection,Facebook,18-24,Female,Lahore,Mobile,246,3,35.48,0,0
+2025-06-05,Clearance,Facebook,18-24,Female,Islamabad,Mobile,229,1,36.31,0,0
+2025-06-06,Brand Awareness,Facebook,45-54,Male,Lahore,Mobile,393,9,99.71,0,0
+2025-06-07,Eid Sale,Facebook,25-34,Female,Islamabad,Mobile,350,3,58.04,0,0
+2025-06-08,Brand Awareness,Facebook,18-24,Female,Multan,Mobile,188,4,46.63,0,0
+2025-06-09,Eid Sale,Facebook,25-34,Male,Karachi,Mobile,211,4,36.54,0,0
+2025-06-10,Winter Collection,Facebook,55+,Male,Karachi,Desktop,433,6,63.07,0,0
+2025-06-11,New Arrivals,Facebook,18-24,Male,Multan,Mobile,489,7,141.99,0,0
+2025-06-12,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,1511,18,235.3,1,2145
+2025-06-13,Brand Awareness,Facebook,45-54,Female,Karachi,Mobile,449,8,107.45,0,0
+2025-06-14,Retargeting,Facebook,25-34,Female,Lahore,Tablet,811,6,159.81,0,0
+2025-06-15,Winter Collection,Facebook,18-24,Male,Lahore,Mobile,528,5,118.61,0,0
+2025-06-16,Winter Collection,Facebook,35-44,Female,Islamabad,Mobile,4440,47,626.41,3,6008
+2025-06-17,Brand Awareness,Facebook,18-24,Male,Lahore,Desktop,254,1,57.19,0,0
+2025-06-18,Brand Awareness,Facebook,25-34,Female,Lahore,Mobile,302,2,49.56,0,0
+2025-06-19,New Arrivals,Facebook,25-34,Male,Lahore,Mobile,723,11,152.19,1,2750
+2025-06-20,Winter Collection,Facebook,25-34,Male,Lahore,Mobile,612,5,132.29,0,0
+2025-06-21,Brand Awareness,Facebook,25-34,Male,Multan,Mobile,735,8,126.41,0,0
+2025-06-22,Winter Collection,Facebook,18-24,Female,Karachi,Desktop,422,7,64.7,1,2141
+2025-06-23,Eid Sale,Facebook,18-24,Female,Multan,Mobile,1611,19,308.05,0,0
+2025-06-24,Brand Awareness,Facebook,25-34,Female,Karachi,Mobile,168,2,46.19,0,0
+2025-06-25,Retargeting,Facebook,18-24,Male,Lahore,Desktop,941,14,173.56,0,0
+2025-06-26,Clearance,Facebook,25-34,Male,Karachi,Mobile,2062,33,318.3,1,2844
+2025-06-27,Brand Awareness,Facebook,45-54,Female,Islamabad,Mobile,626,1,117.82,0,0
+2025-06-28,Brand Awareness,Facebook,25-34,Female,Lahore,Desktop,373,6,96.21,0,0
+2025-06-29,Clearance,Facebook,45-54,Male,Karachi,Mobile,485,8,67.64,2,3063
+2025-06-30,Brand Awareness,Facebook,45-54,Male,Lahore,Mobile,320,7,70.56,0,0
+2025-07-01,Winter Collection,Facebook,35-44,Male,Islamabad,Mobile,436,4,91.18,0,0
+2025-07-02,Eid Sale,Facebook,25-34,Female,Lahore,Mobile,557,5,124.44,0,0
+2025-07-03,Clearance,Facebook,35-44,Male,Lahore,Desktop,1141,13,207.35,0,0
+2025-07-04,Clearance,Facebook,45-54,Female,Islamabad,Desktop,2540,28,304.97,2,2844
+2025-07-05,Eid Sale,Facebook,18-24,Female,Multan,Mobile,1087,15,161.68,0,0
+2025-07-06,Winter Collection,Facebook,35-44,Male,Karachi,Mobile,394,10,82.83,0,0
+2025-07-07,Brand Awareness,Facebook,18-24,Male,Karachi,Mobile,971,15,146.61,0,0
+2025-07-08,New Arrivals,Facebook,18-24,Female,Karachi,Mobile,514,10,104.25,0,0
+2025-07-09,New Arrivals,Facebook,18-24,Female,Lahore,Mobile,455,4,74.3,0,0
+2025-07-10,Eid Sale,Facebook,35-44,Female,Karachi,Mobile,944,6,140.2,0,0
+2025-07-11,New Arrivals,Facebook,18-24,Female,Lahore,Mobile,648,2,92.28,0,0
+2025-07-12,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,815,11,139.35,0,0
+2025-07-13,Eid Sale,Facebook,25-34,Female,Karachi,Mobile,561,5,78.48,1,2537
+2025-07-14,Brand Awareness,Facebook,55+,Female,Faisalabad,Mobile,449,5,92.51,0,0
+2025-07-15,New Arrivals,Facebook,55+,Female,Multan,Mobile,1863,21,291.65,1,2394
+2025-07-16,Eid Sale,Facebook,25-34,Female,Lahore,Mobile,363,5,102.6,0,0
+2025-07-17,Retargeting,Facebook,45-54,Female,Islamabad,Mobile,157,0,30.96,0,0
+2025-07-18,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,334,6,98.59,0,0
+2025-07-19,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,461,6,109.61,0,0
+2025-07-20,Winter Collection,Facebook,18-24,Female,Faisalabad,Mobile,856,9,188.13,1,1223
+2025-07-21,Eid Sale,Facebook,45-54,Female,Multan,Mobile,372,2,62.82,0,0
+2025-07-22,Clearance,Facebook,35-44,Male,Islamabad,Mobile,442,7,96.52,0,0
+2025-07-23,Eid Sale,Facebook,25-34,Female,Islamabad,Mobile,308,3,60.44,0,0
+2025-07-24,New Arrivals,Facebook,25-34,Male,Karachi,Mobile,427,5,99.0,0,0
+2025-07-25,Clearance,Facebook,25-34,Male,Islamabad,Mobile,663,15,131.71,0,0
+2025-07-26,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,726,7,143.45,0,0
+2025-07-27,Eid Sale,Facebook,25-34,Male,Karachi,Mobile,604,1,115.65,0,0
+2025-07-28,New Arrivals,Facebook,25-34,Male,Karachi,Mobile,1152,16,156.22,0,0
+2025-07-29,Clearance,Facebook,25-34,Male,Karachi,Tablet,379,4,76.03,0,0
+2025-07-30,Eid Sale,Facebook,35-44,Male,Karachi,Mobile,439,8,99.56,0,0
+2025-07-31,Winter Collection,Facebook,35-44,Male,Karachi,Mobile,524,5,77.67,0,0
+2025-08-01,Eid Sale,Facebook,25-34,Male,Lahore,Mobile,247,3,65.36,0,0
+2025-08-02,Clearance,Facebook,25-34,Male,Faisalabad,Mobile,198,4,35.19,0,0
+2025-08-03,Eid Sale,Facebook,45-54,Male,Lahore,Mobile,604,6,91.03,0,0
+2025-08-04,Winter Collection,Facebook,18-24,Female,Faisalabad,Desktop,946,8,228.23,0,0
+2025-08-05,Brand Awareness,Facebook,18-24,Female,Islamabad,Mobile,540,7,90.34,0,0
+2025-08-06,New Arrivals,Facebook,35-44,Female,Multan,Desktop,525,8,97.93,1,1430
+2025-08-07,Brand Awareness,Facebook,25-34,Male,Multan,Mobile,1295,23,268.91,1,1863
+2025-08-08,Retargeting,Facebook,25-34,Female,Karachi,Mobile,1685,14,303.08,2,5307
+2025-08-09,Brand Awareness,Facebook,35-44,Female,Islamabad,Mobile,1585,16,300.25,0,0
+2025-08-10,Eid Sale,Facebook,25-34,Male,Multan,Mobile,240,4,46.92,0,0
+2025-08-11,Eid Sale,Facebook,35-44,Male,Karachi,Mobile,568,5,100.92,0,0
+2025-08-12,Eid Sale,Facebook,18-24,Male,Lahore,Mobile,521,7,111.89,0,0
+2025-08-13,Brand Awareness,Facebook,25-34,Male,Lahore,Desktop,398,5,82.94,0,0
+2025-08-14,Clearance,Facebook,25-34,Male,Lahore,Mobile,470,5,90.79,1,2452
+2025-08-15,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,320,3,79.11,0,0
+2025-08-16,Eid Sale,Facebook,45-54,Female,Karachi,Mobile,245,2,42.11,0,0
+2025-08-17,Clearance,Facebook,55+,Female,Lahore,Desktop,409,3,76.65,1,1563
+2025-08-18,Winter Collection,Facebook,18-24,Female,Lahore,Mobile,413,6,75.95,0,0
+2025-08-19,Clearance,Facebook,35-44,Male,Multan,Mobile,383,2,77.5,0,0
+2025-08-20,New Arrivals,Facebook,18-24,Male,Multan,Desktop,1039,17,159.73,0,0
+2025-08-21,New Arrivals,Facebook,35-44,Female,Lahore,Mobile,572,4,118.95,1,2224
+2025-08-22,Retargeting,Facebook,35-44,Female,Lahore,Mobile,182,2,23.6,0,0
+2025-08-23,Eid Sale,Facebook,18-24,Female,Lahore,Desktop,512,4,116.65,0,0
+2025-08-24,New Arrivals,Facebook,45-54,Female,Karachi,Desktop,2706,32,382.21,0,0
+2025-08-25,Eid Sale,Facebook,35-44,Female,Multan,Mobile,266,1,67.32,0,0
+2025-08-26,Retargeting,Facebook,25-34,Female,Faisalabad,Desktop,912,10,143.18,0,0
+2025-08-27,New Arrivals,Facebook,55+,Male,Islamabad,Mobile,321,4,72.37,0,0
+2025-08-28,Brand Awareness,Facebook,25-34,Male,Islamabad,Mobile,1388,17,224.67,0,0
+2025-08-29,Eid Sale,Facebook,55+,Female,Lahore,Mobile,175,1,36.05,0,0
+2025-08-30,Brand Awareness,Facebook,18-24,Male,Karachi,Mobile,610,8,107.73,1,2217
+2025-08-31,Retargeting,Facebook,55+,Male,Faisalabad,Desktop,737,5,133.45,0,0
+2025-09-01,New Arrivals,Facebook,35-44,Female,Faisalabad,Mobile,1216,14,172.93,2,5600
+2025-09-02,Retargeting,Facebook,35-44,Male,Lahore,Desktop,655,9,144.83,0,0
+2025-09-03,Clearance,Facebook,45-54,Female,Multan,Mobile,446,4,97.01,0,0
+2025-09-04,Clearance,Facebook,18-24,Female,Faisalabad,Desktop,650,3,158.71,0,0
+2025-09-05,Brand Awareness,Facebook,35-44,Male,Karachi,Mobile,228,2,45.28,0,0
+2025-09-06,Eid Sale,Facebook,18-24,Female,Karachi,Mobile,143,3,28.61,0,0
+2025-09-07,Retargeting,Facebook,18-24,Female,Karachi,Mobile,916,6,101.29,0,0
+2025-09-08,Winter Collection,Facebook,55+,Female,Karachi,Mobile,875,6,169.23,0,0
+2025-09-09,Winter Collection,Facebook,18-24,Male,Faisalabad,Desktop,350,4,62.68,1,1619
+2025-09-10,Brand Awareness,Facebook,25-34,Male,Karachi,Mobile,512,9,108.16,0,0
+2025-09-11,Retargeting,Facebook,35-44,Male,Karachi,Mobile,453,5,76.21,0,0
+2025-09-12,New Arrivals,Facebook,18-24,Female,Karachi,Mobile,500,9,93.74,0,0
+2025-09-13,New Arrivals,Facebook,45-54,Female,Karachi,Mobile,330,5,63.31,2,3691
+2025-09-14,Brand Awareness,Facebook,35-44,Male,Multan,Mobile,499,6,107.0,0,0
+2025-09-15,Eid Sale,Facebook,25-34,Female,Islamabad,Desktop,582,9,79.05,1,1240
+2025-09-16,Clearance,Facebook,25-34,Female,Lahore,Mobile,255,2,53.76,1,1622
+2025-09-17,Retargeting,Facebook,35-44,Female,Lahore,Mobile,1060,8,146.46,1,1616
+2025-09-18,Retargeting,Facebook,18-24,Male,Karachi,Mobile,1430,27,221.92,0,0
+2025-09-19,Winter Collection,Facebook,25-34,Male,Faisalabad,Desktop,347,4,49.83,0,0
+2025-09-20,Retargeting,Facebook,18-24,Male,Lahore,Desktop,240,6,34.36,2,2441
+2025-09-21,Winter Collection,Facebook,35-44,Male,Lahore,Mobile,352,4,65.95,0,0
+2025-09-22,Winter Collection,Facebook,18-24,Female,Karachi,Mobile,631,8,105.58,0,0
+2025-09-23,New Arrivals,Facebook,45-54,Male,Multan,Mobile,488,4,98.28,0,0
+2025-09-24,New Arrivals,Facebook,18-24,Male,Faisalabad,Mobile,441,4,98.42,0,0
+2025-09-25,Eid Sale,Facebook,18-24,Female,Multan,Mobile,610,6,110.71,0,0
+2025-09-26,New Arrivals,Facebook,18-24,Male,Karachi,Desktop,622,10,120.06,0,0
+2025-09-27,Eid Sale,Facebook,55+,Female,Islamabad,Mobile,707,9,112.59,1,2190
+2025-09-28,Clearance,Facebook,35-44,Male,Faisalabad,Mobile,117,1,21.47,1,2068
+2025-09-29,Brand Awareness,Facebook,25-34,Female,Karachi,Tablet,514,9,88.79,0,0
+2025-09-30,Eid Sale,Facebook,45-54,Female,Multan,Mobile,1072,15,224.31,0,0
+2025-10-01,Clearance,Facebook,55+,Male,Lahore,Mobile,282,1,59.5,0,0
+2025-10-02,Retargeting,Facebook,25-34,Male,Karachi,Mobile,1893,29,497.95,0,0
+2025-10-03,Brand Awareness,Facebook,25-34,Female,Lahore,Mobile,149,3,37.3,0,0
+2025-10-04,Retargeting,Facebook,35-44,Female,Lahore,Mobile,1310,17,337.73,1,1602
+2025-10-05,New Arrivals,Facebook,25-34,Male,Lahore,Tablet,1321,14,167.32,0,0
+2025-10-06,Brand Awareness,Facebook,25-34,Female,Faisalabad,Mobile,291,1,69.57,0,0
+2025-10-07,Brand Awareness,Facebook,25-34,Female,Islamabad,Mobile,275,1,65.53,0,0
+2025-10-08,New Arrivals,Facebook,25-34,Male,Lahore,Mobile,575,8,138.45,1,1481
+2025-10-09,Retargeting,Facebook,25-34,Male,Karachi,Mobile,904,6,167.56,0,0
+2025-10-10,Brand Awareness,Facebook,18-24,Male,Karachi,Mobile,64,0,13.72,0,0
+2025-10-11,New Arrivals,Facebook,18-24,Female,Faisalabad,Desktop,361,3,61.08,0,0
+2025-10-12,Brand Awareness,Facebook,35-44,Female,Faisalabad,Mobile,709,7,138.22,0,0
+2025-10-13,Clearance,Facebook,25-34,Female,Islamabad,Mobile,232,3,27.68,0,0
+2025-10-14,Winter Collection,Facebook,25-34,Female,Lahore,Desktop,2183,32,369.53,1,1646
+2025-10-15,Retargeting,Facebook,25-34,Female,Karachi,Desktop,317,3,49.71,0,0
+2025-10-16,New Arrivals,Facebook,18-24,Male,Islamabad,Mobile,391,6,52.21,0,0
+2025-10-17,Eid Sale,Facebook,25-34,Male,Islamabad,Desktop,1555,24,348.59,0,0
+2025-10-18,Winter Collection,Facebook,35-44,Female,Karachi,Mobile,394,3,61.01,1,1884
+2025-10-19,Eid Sale,Facebook,18-24,Male,Karachi,Desktop,477,8,106.24,0,0
+2025-10-20,New Arrivals,Facebook,35-44,Male,Faisalabad,Mobile,514,5,103.36,0,0
+2025-10-21,New Arrivals,Facebook,25-34,Female,Islamabad,Mobile,283,3,52.92,0,0
+2025-10-22,New Arrivals,Facebook,18-24,Female,Karachi,Desktop,453,9,121.56,1,1669
+2025-10-23,New Arrivals,Facebook,25-34,Male,Karachi,Mobile,288,2,46.9,1,1675
+2025-10-24,Eid Sale,Facebook,45-54,Female,Karachi,Mobile,275,2,51.56,0,0
+2025-10-25,Brand Awareness,Facebook,45-54,Male,Lahore,Mobile,3509,50,414.82,0,0
+2025-10-26,Clearance,Facebook,18-24,Male,Islamabad,Mobile,702,4,129.6,0,0
+2025-10-27,Retargeting,Facebook,25-34,Female,Lahore,Mobile,382,2,90.5,0,0
+2025-10-28,Brand Awareness,Facebook,45-54,Female,Karachi,Mobile,1608,19,237.85,0,0
+2025-10-29,New Arrivals,Facebook,18-24,Male,Multan,Mobile,152,2,40.67,0,0
+2025-10-30,Eid Sale,Facebook,18-24,Male,Karachi,Mobile,451,6,97.16,0,0
+2025-10-31,Clearance,Facebook,25-34,Male,Faisalabad,Mobile,633,6,144.01,0,0
+2025-11-01,New Arrivals,Facebook,18-24,Female,Lahore,Desktop,321,6,54.55,0,0
+2025-11-02,Retargeting,Facebook,45-54,Female,Karachi,Mobile,1072,12,161.29,0,0
+2025-11-03,New Arrivals,Facebook,55+,Male,Karachi,Mobile,617,5,96.39,0,0
+2025-11-04,Retargeting,Facebook,25-34,Male,Lahore,Mobile,446,1,73.49,0,0
+2025-11-05,Brand Awareness,Facebook,35-44,Male,Karachi,Mobile,1479,17,200.34,0,0
+2025-11-06,Winter Collection,Facebook,25-34,Male,Islamabad,Desktop,1098,15,188.18,1,1787
+2025-11-07,Eid Sale,Facebook,25-34,Male,Faisalabad,Mobile,520,6,104.0,0,0
+2025-11-08,Winter Collection,Facebook,45-54,Male,Faisalabad,Mobile,171,2,46.49,0,0
+2025-11-09,Retargeting,Facebook,18-24,Male,Karachi,Mobile,212,5,39.17,0,0
+2025-11-10,New Arrivals,Facebook,18-24,Male,Karachi,Mobile,1848,17,318.45,1,1861
+2025-11-11,New Arrivals,Facebook,18-24,Male,Lahore,Mobile,723,12,137.8,0,0
+2025-11-12,Eid Sale,Facebook,45-54,Female,Faisalabad,Tablet,1861,23,306.68,1,2039
+2025-11-13,Clearance,Facebook,35-44,Male,Lahore,Mobile,1372,11,187.98,0,0
+2025-11-14,Winter Collection,Facebook,18-24,Male,Islamabad,Desktop,525,6,104.36,0,0
+2025-11-15,Eid Sale,Facebook,25-34,Female,Karachi,Mobile,479,8,93.65,0,0
+2025-11-16,Brand Awareness,Facebook,25-34,Male,Karachi,Tablet,248,5,65.38,0,0
+2025-11-17,New Arrivals,Facebook,25-34,Male,Karachi,Mobile,573,5,75.29,0,0
+2025-11-18,New Arrivals,Facebook,45-54,Male,Karachi,Desktop,436,5,90.11,0,0
+2025-11-19,Brand Awareness,Facebook,35-44,Male,Faisalabad,Mobile,504,3,108.67,0,0
+2025-11-20,Eid Sale,Facebook,45-54,Male,Karachi,Mobile,754,6,120.78,0,0
+2025-11-21,Clearance,Facebook,18-24,Female,Lahore,Mobile,1265,15,254.16,2,3679
+2025-11-22,Winter Collection,Facebook,35-44,Female,Lahore,Mobile,664,6,81.21,0,0
+2025-11-23,Eid Sale,Facebook,18-24,Female,Karachi,Mobile,438,6,72.03,0,0
+2025-11-24,Clearance,Facebook,25-34,Male,Lahore,Mobile,571,6,116.73,0,0
+2025-11-25,Winter Collection,Facebook,25-34,Female,Lahore,Mobile,844,13,156.72,1,2226
+2025-11-26,Winter Collection,Facebook,25-34,Male,Lahore,Tablet,1574,18,204.73,3,5995
+2025-11-27,Brand Awareness,Facebook,35-44,Female,Karachi,Desktop,505,4,78.73,1,2753
+2025-11-28,Eid Sale,Facebook,18-24,Female,Multan,Desktop,236,5,53.44,0,0
+2025-11-29,New Arrivals,Facebook,45-54,Female,Lahore,Tablet,429,3,91.85,0,0
+2025-11-30,Eid Sale,Facebook,18-24,Female,Faisalabad,Mobile,537,4,115.03,0,0
+2025-12-01,Eid Sale,Facebook,18-24,Male,Faisalabad,Mobile,339,4,64.01,0,0
+2025-12-02,Brand Awareness,Facebook,18-24,Male,Faisalabad,Mobile,236,2,38.53,0,0
+2025-12-03,Retargeting,Facebook,25-34,Female,Karachi,Mobile,258,5,36.65,1,1090
+2025-12-04,New Arrivals,Facebook,25-34,Female,Faisalabad,Mobile,699,11,177.01,1,1330
+2025-12-05,Winter Collection,Facebook,45-54,Male,Lahore,Mobile,455,7,75.36,0,0
+2025-12-06,New Arrivals,Facebook,18-24,Male,Lahore,Desktop,1527,20,268.58,0,0
+2025-12-07,Eid Sale,Facebook,35-44,Female,Karachi,Tablet,561,8,79.02,1,1287
+2025-12-08,Clearance,Facebook,35-44,Male,Lahore,Mobile,284,3,48.14,0,0
+2025-12-09,Clearance,Facebook,25-34,Female,Faisalabad,Desktop,185,2,44.89,0,0
+2025-12-10,Clearance,Facebook,25-34,Male,Karachi,Mobile,632,5,110.43,0,0
+2025-12-11,Clearance,Facebook,35-44,Female,Islamabad,Mobile,349,3,69.03,0,0
+2025-12-12,Eid Sale,Facebook,18-24,Female,Multan,Desktop,408,4,98.94,0,0
+2025-12-13,Winter Collection,Facebook,45-54,Male,Karachi,Mobile,731,7,121.95,0,0
+2025-12-14,New Arrivals,Facebook,18-24,Male,Karachi,Mobile,1106,16,165.13,0,0
+2025-12-15,Winter Collection,Facebook,25-34,Female,Karachi,Mobile,464,3,71.02,0,0
+2025-12-16,Brand Awareness,Facebook,25-34,Female,Karachi,Mobile,435,7,78.36,0,0
+2025-12-17,Brand Awareness,Facebook,18-24,Female,Lahore,Desktop,555,8,119.35,0,0
+2025-12-18,Eid Sale,Facebook,18-24,Female,Islamabad,Mobile,960,11,199.47,0,0
+2025-12-19,New Arrivals,Facebook,18-24,Male,Multan,Mobile,355,4,74.78,0,0
+2025-12-20,Clearance,Facebook,35-44,Female,Islamabad,Mobile,794,16,153.57,0,0
+2025-12-21,Eid Sale,Facebook,18-24,Male,Karachi,Mobile,522,5,87.43,2,2949
+2025-12-22,Winter Collection,Facebook,18-24,Male,Islamabad,Desktop,1475,13,229.22,1,1986
+2025-12-23,Clearance,Facebook,25-34,Female,Lahore,Mobile,1712,23,187.65,1,2293
+2025-12-24,Brand Awareness,Facebook,18-24,Male,Lahore,Mobile,323,1,65.15,0,0
+2025-12-25,Winter Collection,Facebook,18-24,Male,Lahore,Mobile,743,8,146.69,2,5906
+2025-12-26,Winter Collection,Facebook,18-24,Male,Lahore,Mobile,206,0,39.54,0,0
+2025-12-27,Retargeting,Facebook,35-44,Female,Karachi,Desktop,319,5,81.43,0,0
+2025-12-28,New Arrivals,Facebook,45-54,Male,Islamabad,Tablet,648,8,117.6,0,0
+2025-12-29,New Arrivals,Facebook,45-54,Female,Lahore,Mobile,1556,20,280.54,0,0
+2025-12-30,Winter Collection,Facebook,45-54,Male,Karachi,Mobile,298,1,59.72,0,0
+2025-12-31,Eid Sale,Facebook,25-34,Female,Multan,Desktop,629,7,83.91,1,1284
+2025-01-01,Eid Sale,Instagram,25-34,Male,Karachi,Desktop,481,3,110.83,1,1467
+2025-01-02,New Arrivals,Instagram,18-24,Male,Karachi,Mobile,204,5,61.33,0,0
+2025-01-03,Eid Sale,Instagram,18-24,Female,Faisalabad,Mobile,286,0,53.24,0,0
+2025-01-04,Brand Awareness,Instagram,45-54,Female,Lahore,Mobile,568,4,124.24,0,0
+2025-01-05,Eid Sale,Instagram,45-54,Female,Faisalabad,Mobile,490,6,80.68,0,0
+2025-01-06,New Arrivals,Instagram,45-54,Male,Lahore,Mobile,1009,12,246.07,0,0
+2025-01-07,Winter Collection,Instagram,18-24,Male,Karachi,Desktop,337,5,95.22,0,0
+2025-01-08,Winter Collection,Instagram,35-44,Female,Lahore,Mobile,446,7,116.97,2,3158
+2025-01-09,Clearance,Instagram,35-44,Male,Lahore,Mobile,871,7,169.84,0,0
+2025-01-10,Clearance,Instagram,35-44,Male,Faisalabad,Mobile,453,4,87.25,0,0
+2025-01-11,Clearance,Instagram,35-44,Female,Lahore,Mobile,285,2,46.79,1,2020
+2025-01-12,Eid Sale,Instagram,25-34,Male,Faisalabad,Desktop,2685,23,499.52,0,0
+2025-01-13,Winter Collection,Instagram,18-24,Female,Lahore,Mobile,616,6,102.12,0,0
+2025-01-14,New Arrivals,Instagram,18-24,Male,Islamabad,Mobile,281,5,54.34,0,0
+2025-01-15,New Arrivals,Instagram,18-24,Female,Multan,Mobile,484,7,102.26,0,0
+2025-01-16,Eid Sale,Instagram,25-34,Female,Faisalabad,Mobile,393,4,70.25,0,0
+2025-01-17,Eid Sale,Instagram,25-34,Female,Lahore,Mobile,299,1,41.75,0,0
+2025-01-18,Brand Awareness,Instagram,35-44,Male,Karachi,Mobile,371,5,79.6,0,0
+2025-01-19,Eid Sale,Instagram,18-24,Male,Karachi,Mobile,327,3,56.99,0,0
+2025-01-20,Brand Awareness,Instagram,45-54,Female,Karachi,Mobile,236,2,59.04,0,0
+2025-01-21,Retargeting,Instagram,18-24,Female,Lahore,Mobile,365,4,118.89,0,0
+2025-01-22,Winter Collection,Instagram,45-54,Female,Karachi,Mobile,95,1,25.49,0,0
+2025-01-23,New Arrivals,Instagram,25-34,Male,Lahore,Mobile,186,2,49.58,0,0
+2025-01-24,Retargeting,Instagram,25-34,Male,Faisalabad,Mobile,445,4,70.98,0,0
+2025-01-25,Clearance,Instagram,35-44,Female,Karachi,Desktop,853,11,152.97,0,0
+2025-01-26,Retargeting,Instagram,25-34,Female,Lahore,Mobile,495,2,85.19,0,0
+2025-01-27,Retargeting,Instagram,35-44,Male,Karachi,Mobile,820,7,177.96,0,0
+2025-01-28,Clearance,Instagram,25-34,Female,Islamabad,Desktop,1032,12,169.71,0,0
+2025-01-29,Brand Awareness,Instagram,18-24,Male,Lahore,Mobile,345,4,83.51,1,1169
+2025-01-30,Retargeting,Instagram,25-34,Male,Lahore,Mobile,610,5,97.46,2,3367
+2025-01-31,Eid Sale,Instagram,55+,Male,Karachi,Desktop,617,8,164.22,1,1832
+2025-02-01,Clearance,Instagram,35-44,Female,Lahore,Desktop,342,1,62.12,0,0
+2025-02-02,Eid Sale,Instagram,35-44,Female,Karachi,Mobile,268,4,56.97,0,0
+2025-02-03,New Arrivals,Instagram,18-24,Female,Karachi,Mobile,636,4,156.24,0,0
+2025-02-04,Winter Collection,Instagram,18-24,Female,Karachi,Mobile,438,4,128.65,0,0
+2025-02-05,Winter Collection,Instagram,55+,Male,Islamabad,Mobile,409,1,86.87,0,0
+2025-02-06,Brand Awareness,Instagram,18-24,Female,Lahore,Mobile,257,2,51.07,0,0
+2025-02-07,Eid Sale,Instagram,45-54,Female,Faisalabad,Mobile,522,3,118.02,0,0
+2025-02-08,Eid Sale,Instagram,35-44,Female,Lahore,Mobile,1274,11,221.93,1,1483
+2025-02-09,Winter Collection,Instagram,18-24,Female,Lahore,Desktop,492,5,91.27,1,1463
+2025-02-10,Brand Awareness,Instagram,18-24,Female,Karachi,Mobile,636,6,87.48,0,0
+2025-02-11,Winter Collection,Instagram,18-24,Female,Karachi,Mobile,264,0,47.7,0,0
+2025-02-12,Retargeting,Instagram,18-24,Male,Faisalabad,Mobile,400,6,78.22,0,0
+2025-02-13,Eid Sale,Instagram,25-34,Male,Lahore,Mobile,796,6,95.91,0,0
+2025-02-14,New Arrivals,Instagram,18-24,Female,Multan,Mobile,1097,10,172.37,0,0
+2025-02-15,Brand Awareness,Instagram,35-44,Male,Karachi,Mobile,669,6,150.16,0,0
+2025-02-16,Clearance,Instagram,35-44,Female,Lahore,Mobile,3343,36,710.04,2,2486
+2025-02-17,Brand Awareness,Instagram,45-54,Female,Lahore,Mobile,286,5,59.93,0,0
+2025-02-18,New Arrivals,Instagram,18-24,Female,Islamabad,Mobile,448,4,89.75,0,0
+2025-02-19,Brand Awareness,Instagram,55+,Female,Karachi,Mobile,308,1,61.02,0,0
+2025-02-20,Retargeting,Instagram,25-34,Male,Lahore,Mobile,783,8,155.4,0,0
+2025-02-21,Retargeting,Instagram,35-44,Female,Islamabad,Mobile,1222,16,319.13,1,1918
+2025-02-22,Brand Awareness,Instagram,18-24,Female,Karachi,Mobile,296,1,68.46,0,0
+2025-02-23,Clearance,Instagram,18-24,Female,Multan,Mobile,344,3,71.22,2,4079
+2025-02-24,Winter Collection,Instagram,18-24,Male,Faisalabad,Mobile,457,2,116.37,0,0
+2025-02-25,New Arrivals,Instagram,35-44,Female,Islamabad,Mobile,629,16,115.14,0,0
+2025-02-26,Winter Collection,Instagram,25-34,Female,Karachi,Mobile,825,9,103.6,0,0
+2025-02-27,Retargeting,Instagram,35-44,Male,Islamabad,Mobile,161,0,45.88,0,0
+2025-02-28,Eid Sale,Instagram,18-24,Female,Faisalabad,Desktop,992,10,176.85,0,0
+2025-03-01,New Arrivals,Instagram,18-24,Female,Karachi,Mobile,190,0,43.41,0,0
+2025-03-02,New Arrivals,Instagram,18-24,Female,Karachi,Mobile,907,7,189.8,0,0
+2025-03-03,Clearance,Instagram,25-34,Female,Karachi,Desktop,241,2,50.16,0,0
+2025-03-04,Retargeting,Instagram,18-24,Male,Karachi,Tablet,371,6,106.62,0,0
+2025-03-05,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,165,4,31.44,1,2298
+2025-03-06,Clearance,Instagram,18-24,Male,Faisalabad,Mobile,397,4,77.43,0,0
+2025-03-07,New Arrivals,Instagram,45-54,Female,Lahore,Mobile,1003,10,171.5,0,0
+2025-03-08,Clearance,Instagram,25-34,Female,Lahore,Mobile,212,2,34.66,0,0
+2025-03-09,Clearance,Instagram,18-24,Female,Faisalabad,Mobile,310,3,65.98,0,0
+2025-03-10,New Arrivals,Instagram,18-24,Female,Islamabad,Mobile,386,4,86.25,0,0
+2025-03-11,Clearance,Instagram,35-44,Female,Karachi,Mobile,1131,7,200.79,0,0
+2025-03-12,New Arrivals,Instagram,25-34,Female,Karachi,Mobile,228,2,45.64,0,0
+2025-03-13,New Arrivals,Instagram,25-34,Male,Karachi,Mobile,719,10,177.62,0,0
+2025-03-14,Winter Collection,Instagram,35-44,Female,Karachi,Mobile,174,1,57.54,0,0
+2025-03-15,Winter Collection,Instagram,18-24,Male,Lahore,Mobile,156,0,24.7,0,0
+2025-03-16,Clearance,Instagram,35-44,Male,Karachi,Mobile,981,10,181.28,0,0
+2025-03-17,Clearance,Instagram,25-34,Female,Multan,Mobile,1454,15,287.73,1,2293
+2025-03-18,Eid Sale,Instagram,45-54,Male,Multan,Mobile,663,4,139.39,0,0
+2025-03-19,Brand Awareness,Instagram,35-44,Female,Karachi,Mobile,757,7,205.07,0,0
+2025-03-20,Clearance,Instagram,35-44,Female,Karachi,Mobile,1090,10,199.07,0,0
+2025-03-21,New Arrivals,Instagram,25-34,Male,Islamabad,Mobile,106,2,21.11,0,0
+2025-03-22,Retargeting,Instagram,18-24,Female,Karachi,Mobile,468,7,89.55,0,0
+2025-03-23,New Arrivals,Instagram,18-24,Male,Faisalabad,Mobile,216,3,64.94,0,0
+2025-03-24,New Arrivals,Instagram,18-24,Male,Multan,Mobile,609,12,107.68,0,0
+2025-03-25,Winter Collection,Instagram,45-54,Female,Karachi,Mobile,697,10,101.44,0,0
+2025-03-26,Eid Sale,Instagram,25-34,Female,Lahore,Mobile,429,7,97.55,2,3181
+2025-03-27,Clearance,Instagram,35-44,Female,Faisalabad,Mobile,281,2,66.22,0,0
+2025-03-28,Retargeting,Instagram,35-44,Male,Karachi,Mobile,552,6,106.01,0,0
+2025-03-29,Clearance,Instagram,45-54,Female,Islamabad,Desktop,612,7,148.32,0,0
+2025-03-30,Winter Collection,Instagram,25-34,Female,Karachi,Mobile,1658,23,345.58,0,0
+2025-03-31,New Arrivals,Instagram,25-34,Male,Karachi,Mobile,808,7,177.06,0,0
+2025-04-01,New Arrivals,Instagram,35-44,Female,Karachi,Desktop,540,5,103.52,0,0
+2025-04-02,Brand Awareness,Instagram,25-34,Male,Karachi,Mobile,258,1,68.65,0,0
+2025-04-03,Winter Collection,Instagram,35-44,Female,Lahore,Mobile,565,6,109.51,1,2186
+2025-04-04,Eid Sale,Instagram,18-24,Female,Lahore,Mobile,514,8,118.58,0,0
+2025-04-05,Brand Awareness,Instagram,18-24,Male,Faisalabad,Mobile,830,2,142.97,0,0
+2025-04-06,Brand Awareness,Instagram,55+,Male,Karachi,Mobile,397,4,65.96,0,0
+2025-04-07,Eid Sale,Instagram,35-44,Female,Karachi,Mobile,724,7,125.49,0,0
+2025-04-08,Eid Sale,Instagram,18-24,Male,Karachi,Mobile,344,3,78.7,0,0
+2025-04-09,Clearance,Instagram,25-34,Male,Karachi,Mobile,857,14,125.42,0,0
+2025-04-10,Retargeting,Instagram,25-34,Female,Lahore,Mobile,232,4,42.43,0,0
+2025-04-11,Clearance,Instagram,25-34,Male,Lahore,Mobile,654,7,89.26,0,0
+2025-04-12,Eid Sale,Instagram,25-34,Female,Multan,Mobile,884,10,139.25,0,0
+2025-04-13,Eid Sale,Instagram,25-34,Female,Lahore,Mobile,757,6,136.95,0,0
+2025-04-14,New Arrivals,Instagram,35-44,Female,Karachi,Desktop,178,5,48.27,1,1311
+2025-04-15,Retargeting,Instagram,25-34,Male,Faisalabad,Mobile,170,1,41.59,0,0
+2025-04-16,Winter Collection,Instagram,35-44,Male,Islamabad,Desktop,1175,5,217.12,0,0
+2025-04-17,Eid Sale,Instagram,35-44,Female,Islamabad,Tablet,744,3,155.41,0,0
+2025-04-18,New Arrivals,Instagram,55+,Male,Karachi,Mobile,947,2,171.46,0,0
+2025-04-19,Eid Sale,Instagram,35-44,Female,Lahore,Mobile,416,3,120.67,0,0
+2025-04-20,Eid Sale,Instagram,25-34,Male,Islamabad,Desktop,186,4,43.41,0,0
+2025-04-21,Retargeting,Instagram,25-34,Female,Karachi,Mobile,777,8,198.61,1,1801
+2025-04-22,Retargeting,Instagram,35-44,Female,Karachi,Mobile,201,3,56.91,0,0
+2025-04-23,Winter Collection,Instagram,45-54,Female,Karachi,Mobile,315,4,54.66,0,0
+2025-04-24,Winter Collection,Instagram,25-34,Male,Islamabad,Mobile,384,4,77.04,0,0
+2025-04-25,Winter Collection,Instagram,18-24,Female,Faisalabad,Desktop,1857,16,215.23,0,0
+2025-04-26,Winter Collection,Instagram,35-44,Male,Karachi,Tablet,1193,23,185.75,0,0
+2025-04-27,New Arrivals,Instagram,35-44,Male,Multan,Mobile,209,2,39.35,0,0
+2025-04-28,New Arrivals,Instagram,18-24,Female,Karachi,Mobile,339,5,60.77,0,0
+2025-04-29,Winter Collection,Instagram,25-34,Male,Karachi,Mobile,450,2,101.64,0,0
+2025-04-30,Clearance,Instagram,25-34,Male,Karachi,Mobile,477,5,67.69,0,0
+2025-05-01,Clearance,Instagram,18-24,Male,Lahore,Tablet,708,2,121.43,0,0
+2025-05-02,New Arrivals,Instagram,45-54,Female,Lahore,Mobile,258,1,68.46,0,0
+2025-05-03,Winter Collection,Instagram,18-24,Female,Karachi,Desktop,1232,10,229.88,0,0
+2025-05-04,Clearance,Instagram,25-34,Male,Islamabad,Mobile,159,2,41.75,0,0
+2025-05-05,New Arrivals,Instagram,45-54,Male,Faisalabad,Desktop,271,6,62.52,0,0
+2025-05-06,Winter Collection,Instagram,25-34,Female,Lahore,Mobile,479,3,93.86,0,0
+2025-05-07,Winter Collection,Instagram,45-54,Female,Multan,Mobile,294,3,61.78,0,0
+2025-05-08,New Arrivals,Instagram,18-24,Female,Multan,Mobile,135,0,27.33,0,0
+2025-05-09,Clearance,Instagram,25-34,Female,Faisalabad,Mobile,703,8,130.39,0,0
+2025-05-10,Clearance,Instagram,45-54,Male,Lahore,Mobile,661,4,148.27,0,0
+2025-05-11,Winter Collection,Instagram,18-24,Female,Lahore,Desktop,444,4,84.67,0,0
+2025-05-12,New Arrivals,Instagram,45-54,Male,Lahore,Desktop,207,2,56.94,0,0
+2025-05-13,Brand Awareness,Instagram,18-24,Female,Faisalabad,Mobile,836,9,165.95,0,0
+2025-05-14,New Arrivals,Instagram,25-34,Female,Faisalabad,Mobile,1867,20,290.95,0,0
+2025-05-15,Retargeting,Instagram,45-54,Female,Islamabad,Mobile,716,8,128.52,0,0
+2025-05-16,Eid Sale,Instagram,18-24,Female,Multan,Mobile,718,8,136.6,0,0
+2025-05-17,Brand Awareness,Instagram,25-34,Male,Islamabad,Mobile,287,2,49.92,0,0
+2025-05-18,Brand Awareness,Instagram,25-34,Male,Karachi,Mobile,399,2,80.32,0,0
+2025-05-19,Winter Collection,Instagram,35-44,Male,Lahore,Mobile,721,8,204.98,0,0
+2025-05-20,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,610,3,92.43,0,0
+2025-05-21,New Arrivals,Instagram,25-34,Male,Karachi,Mobile,1823,18,315.27,0,0
+2025-05-22,Eid Sale,Instagram,18-24,Female,Multan,Mobile,128,4,27.95,0,0
+2025-05-23,Brand Awareness,Instagram,55+,Female,Faisalabad,Mobile,1346,16,254.62,0,0
+2025-05-24,Brand Awareness,Instagram,25-34,Male,Karachi,Mobile,438,3,96.57,0,0
+2025-05-25,Brand Awareness,Instagram,18-24,Female,Islamabad,Mobile,863,6,180.01,1,1380
+2025-05-26,Clearance,Instagram,25-34,Female,Islamabad,Mobile,347,5,89.81,0,0
+2025-05-27,New Arrivals,Instagram,35-44,Male,Lahore,Mobile,236,1,61.16,0,0
+2025-05-28,Retargeting,Instagram,18-24,Female,Karachi,Mobile,771,8,203.2,1,2185
+2025-05-29,Clearance,Instagram,25-34,Male,Karachi,Mobile,149,1,43.59,0,0
+2025-05-30,Winter Collection,Instagram,45-54,Male,Lahore,Desktop,1063,6,200.23,0,0
+2025-05-31,Brand Awareness,Instagram,55+,Female,Multan,Mobile,1081,12,252.07,1,1478
+2025-06-01,New Arrivals,Instagram,35-44,Female,Lahore,Mobile,386,6,81.25,0,0
+2025-06-02,Retargeting,Instagram,25-34,Female,Islamabad,Mobile,390,7,90.1,0,0
+2025-06-03,New Arrivals,Instagram,18-24,Male,Multan,Mobile,367,2,72.9,1,1617
+2025-06-04,Eid Sale,Instagram,18-24,Female,Karachi,Tablet,422,3,91.92,0,0
+2025-06-05,Winter Collection,Instagram,18-24,Male,Islamabad,Mobile,409,6,75.66,1,1097
+2025-06-06,New Arrivals,Instagram,35-44,Female,Faisalabad,Mobile,435,7,78.72,0,0
+2025-06-07,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,289,3,83.9,0,0
+2025-06-08,Eid Sale,Instagram,25-34,Female,Multan,Desktop,883,12,198.07,1,1982
+2025-06-09,New Arrivals,Instagram,45-54,Female,Islamabad,Mobile,361,1,80.43,0,0
+2025-06-10,Retargeting,Instagram,25-34,Female,Karachi,Mobile,645,8,119.06,0,0
+2025-06-11,Clearance,Instagram,45-54,Female,Karachi,Mobile,632,4,90.37,0,0
+2025-06-12,Winter Collection,Instagram,45-54,Male,Karachi,Desktop,558,4,113.14,0,0
+2025-06-13,Clearance,Instagram,55+,Male,Lahore,Mobile,413,4,88.33,0,0
+2025-06-14,New Arrivals,Instagram,25-34,Female,Karachi,Mobile,1053,5,176.1,2,4552
+2025-06-15,Brand Awareness,Instagram,55+,Female,Islamabad,Mobile,159,3,28.61,1,2235
+2025-06-16,Retargeting,Instagram,55+,Male,Karachi,Desktop,266,2,66.52,1,1987
+2025-06-17,Retargeting,Instagram,25-34,Male,Lahore,Mobile,808,11,155.02,1,3307
+2025-06-18,Winter Collection,Instagram,25-34,Male,Karachi,Mobile,252,2,51.23,0,0
+2025-06-19,Eid Sale,Instagram,25-34,Female,Islamabad,Mobile,312,3,59.4,0,0
+2025-06-20,Eid Sale,Instagram,45-54,Male,Karachi,Mobile,1409,8,231.57,0,0
+2025-06-21,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,369,3,69.29,0,0
+2025-06-22,New Arrivals,Instagram,18-24,Female,Karachi,Mobile,545,5,92.67,0,0
+2025-06-23,Eid Sale,Instagram,35-44,Male,Lahore,Mobile,90,1,19.27,0,0
+2025-06-24,Retargeting,Instagram,55+,Female,Multan,Desktop,632,5,142.83,0,0
+2025-06-25,Brand Awareness,Instagram,25-34,Male,Islamabad,Mobile,321,2,61.34,0,0
+2025-06-26,Winter Collection,Instagram,18-24,Female,Karachi,Tablet,539,4,93.06,1,2164
+2025-06-27,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,436,0,118.74,0,0
+2025-06-28,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,471,3,122.2,0,0
+2025-06-29,Clearance,Instagram,55+,Male,Karachi,Mobile,214,6,54.84,0,0
+2025-06-30,Eid Sale,Instagram,35-44,Female,Faisalabad,Mobile,240,2,43.15,0,0
+2025-07-01,Winter Collection,Instagram,55+,Female,Lahore,Mobile,589,8,167.04,1,1926
+2025-07-02,Clearance,Instagram,35-44,Male,Lahore,Mobile,721,9,131.95,0,0
+2025-07-03,New Arrivals,Instagram,18-24,Male,Lahore,Mobile,1017,8,147.27,0,0
+2025-07-04,Brand Awareness,Instagram,25-34,Male,Karachi,Mobile,369,3,82.34,0,0
+2025-07-05,New Arrivals,Instagram,45-54,Female,Multan,Desktop,361,7,74.5,0,0
+2025-07-06,New Arrivals,Instagram,35-44,Female,Karachi,Mobile,296,3,43.84,0,0
+2025-07-07,Winter Collection,Instagram,35-44,Female,Karachi,Mobile,131,0,31.41,0,0
+2025-07-08,Winter Collection,Instagram,35-44,Female,Karachi,Mobile,533,10,178.79,0,0
+2025-07-09,Clearance,Instagram,25-34,Male,Karachi,Mobile,634,10,114.33,2,2674
+2025-07-10,Winter Collection,Instagram,25-34,Female,Karachi,Mobile,905,11,170.96,0,0
+2025-07-11,Brand Awareness,Instagram,25-34,Male,Multan,Desktop,227,1,48.68,0,0
+2025-07-12,Winter Collection,Instagram,18-24,Female,Karachi,Mobile,508,2,89.46,0,0
+2025-07-13,Clearance,Instagram,25-34,Male,Karachi,Mobile,360,3,104.07,0,0
+2025-07-14,New Arrivals,Instagram,18-24,Female,Multan,Mobile,1480,14,247.43,0,0
+2025-07-15,Clearance,Instagram,18-24,Female,Islamabad,Mobile,484,7,85.12,0,0
+2025-07-16,Brand Awareness,Instagram,35-44,Female,Lahore,Mobile,512,3,107.4,0,0
+2025-07-17,Eid Sale,Instagram,18-24,Male,Faisalabad,Mobile,1298,8,214.73,0,0
+2025-07-18,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,363,2,68.16,1,1157
+2025-07-19,Eid Sale,Instagram,45-54,Female,Karachi,Mobile,217,2,61.71,0,0
+2025-07-20,Eid Sale,Instagram,18-24,Female,Faisalabad,Mobile,106,2,27.25,0,0
+2025-07-21,New Arrivals,Instagram,18-24,Female,Multan,Desktop,471,6,102.52,1,1901
+2025-07-22,Eid Sale,Instagram,18-24,Female,Karachi,Mobile,406,6,87.5,0,0
+2025-07-23,Retargeting,Instagram,18-24,Male,Karachi,Desktop,169,5,32.8,0,0
+2025-07-24,Eid Sale,Instagram,25-34,Female,Islamabad,Mobile,730,7,119.68,0,0
+2025-07-25,Winter Collection,Instagram,18-24,Female,Karachi,Mobile,528,3,91.85,0,0
+2025-07-26,New Arrivals,Instagram,18-24,Female,Multan,Mobile,978,6,192.59,0,0
+2025-07-27,Winter Collection,Instagram,25-34,Female,Karachi,Mobile,405,5,90.04,2,3671
+2025-07-28,Winter Collection,Instagram,18-24,Male,Faisalabad,Mobile,522,5,132.04,0,0
+2025-07-29,Winter Collection,Instagram,45-54,Male,Karachi,Mobile,856,9,150.18,0,0
+2025-07-30,Winter Collection,Instagram,25-34,Male,Lahore,Mobile,390,5,65.17,0,0
+2025-07-31,Brand Awareness,Instagram,45-54,Female,Karachi,Mobile,405,4,80.33,0,0
+2025-08-01,New Arrivals,Instagram,25-34,Female,Karachi,Mobile,638,7,165.9,0,0
+2025-08-02,Winter Collection,Instagram,18-24,Female,Lahore,Tablet,149,0,30.72,0,0
+2025-08-03,Clearance,Instagram,25-34,Female,Islamabad,Mobile,695,6,105.02,0,0
+2025-08-04,Clearance,Instagram,45-54,Female,Karachi,Desktop,422,5,86.12,0,0
+2025-08-05,Clearance,Instagram,25-34,Male,Lahore,Tablet,404,4,55.95,0,0
+2025-08-06,Eid Sale,Instagram,25-34,Female,Islamabad,Mobile,254,4,51.74,0,0
+2025-08-07,New Arrivals,Instagram,25-34,Female,Lahore,Mobile,207,3,48.0,0,0
+2025-08-08,Clearance,Instagram,25-34,Female,Islamabad,Mobile,468,3,121.01,0,0
+2025-08-09,Retargeting,Instagram,35-44,Male,Karachi,Tablet,565,8,111.51,1,2150
+2025-08-10,New Arrivals,Instagram,45-54,Male,Islamabad,Mobile,319,7,78.73,0,0
+2025-08-11,Eid Sale,Instagram,25-34,Female,Islamabad,Desktop,712,6,175.08,0,0
+2025-08-12,Eid Sale,Instagram,25-34,Male,Multan,Mobile,125,1,24.66,0,0
+2025-08-13,Winter Collection,Instagram,25-34,Male,Faisalabad,Mobile,927,10,153.78,0,0
+2025-08-14,Brand Awareness,Instagram,18-24,Female,Lahore,Mobile,143,2,32.32,0,0
+2025-08-15,New Arrivals,Instagram,35-44,Female,Karachi,Mobile,260,0,51.26,0,0
+2025-08-16,Brand Awareness,Instagram,35-44,Male,Karachi,Mobile,398,11,100.11,0,0
+2025-08-17,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,453,5,99.36,0,0
+2025-08-18,Retargeting,Instagram,35-44,Male,Karachi,Mobile,1209,12,321.05,1,2469
+2025-08-19,New Arrivals,Instagram,35-44,Female,Lahore,Mobile,483,6,101.52,0,0
+2025-08-20,Clearance,Instagram,35-44,Male,Karachi,Mobile,121,0,31.98,0,0
+2025-08-21,Winter Collection,Instagram,55+,Male,Lahore,Mobile,221,0,52.13,0,0
+2025-08-22,Brand Awareness,Instagram,18-24,Male,Islamabad,Mobile,372,0,97.09,0,0
+2025-08-23,Winter Collection,Instagram,25-34,Male,Karachi,Mobile,324,4,69.07,0,0
+2025-08-24,Eid Sale,Instagram,25-34,Female,Faisalabad,Mobile,214,3,50.09,0,0
+2025-08-25,Clearance,Instagram,18-24,Female,Karachi,Mobile,255,1,63.63,0,0
+2025-08-26,Clearance,Instagram,25-34,Male,Karachi,Mobile,585,9,139.14,0,0
+2025-08-27,Clearance,Instagram,35-44,Male,Lahore,Tablet,496,6,92.77,0,0
+2025-08-28,Clearance,Instagram,25-34,Male,Islamabad,Desktop,1143,9,215.73,1,2892
+2025-08-29,New Arrivals,Instagram,25-34,Male,Lahore,Mobile,1983,23,310.59,3,4943
+2025-08-30,Eid Sale,Instagram,18-24,Male,Faisalabad,Mobile,711,4,135.17,0,0
+2025-08-31,Clearance,Instagram,25-34,Female,Karachi,Mobile,533,8,113.77,0,0
+2025-09-01,Eid Sale,Instagram,18-24,Male,Islamabad,Mobile,165,0,33.95,0,0
+2025-09-02,Eid Sale,Instagram,18-24,Male,Islamabad,Mobile,200,1,56.31,0,0
+2025-09-03,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,255,0,58.74,0,0
+2025-09-04,Winter Collection,Instagram,18-24,Male,Karachi,Mobile,304,3,62.75,0,0
+2025-09-05,Eid Sale,Instagram,18-24,Female,Multan,Mobile,112,0,32.58,0,0
+2025-09-06,New Arrivals,Instagram,55+,Female,Lahore,Mobile,505,7,103.78,0,0
+2025-09-07,Clearance,Instagram,45-54,Female,Karachi,Mobile,122,3,22.79,1,2241
+2025-09-08,Winter Collection,Instagram,35-44,Female,Faisalabad,Mobile,326,4,91.65,0,0
+2025-09-09,Clearance,Instagram,25-34,Female,Karachi,Desktop,386,1,65.9,0,0
+2025-09-10,Winter Collection,Instagram,35-44,Male,Multan,Desktop,946,11,166.54,1,2445
+2025-09-11,Eid Sale,Instagram,45-54,Female,Lahore,Mobile,657,8,130.97,0,0
+2025-09-12,Clearance,Instagram,35-44,Female,Karachi,Tablet,416,1,67.29,1,1766
+2025-09-13,Clearance,Instagram,45-54,Female,Islamabad,Desktop,472,2,84.91,0,0
+2025-09-14,New Arrivals,Instagram,45-54,Male,Faisalabad,Mobile,204,3,45.41,2,2480
+2025-09-15,Eid Sale,Instagram,45-54,Male,Faisalabad,Mobile,845,9,185.69,0,0
+2025-09-16,Clearance,Instagram,18-24,Female,Lahore,Mobile,284,2,47.48,0,0
+2025-09-17,Clearance,Instagram,18-24,Female,Multan,Mobile,246,3,69.3,0,0
+2025-09-18,Eid Sale,Instagram,45-54,Female,Islamabad,Mobile,385,1,90.56,0,0
+2025-09-19,Clearance,Instagram,35-44,Male,Multan,Tablet,452,4,123.62,0,0
+2025-09-20,Winter Collection,Instagram,25-34,Female,Lahore,Mobile,1492,21,310.33,0,0
+2025-09-21,Brand Awareness,Instagram,35-44,Male,Lahore,Mobile,65,0,14.19,0,0
+2025-09-22,Retargeting,Instagram,35-44,Female,Lahore,Mobile,164,1,33.56,0,0
+2025-09-23,Winter Collection,Instagram,35-44,Female,Lahore,Desktop,65,0,15.0,0,0
+2025-09-24,Brand Awareness,Instagram,25-34,Male,Karachi,Mobile,252,4,51.01,0,0
+2025-09-25,Eid Sale,Instagram,18-24,Male,Multan,Mobile,324,4,69.6,0,0
+2025-09-26,Eid Sale,Instagram,25-34,Male,Islamabad,Desktop,608,4,112.82,0,0
+2025-09-27,Winter Collection,Instagram,25-34,Male,Islamabad,Mobile,1069,11,159.0,0,0
+2025-09-28,Clearance,Instagram,18-24,Male,Karachi,Mobile,417,6,89.98,0,0
+2025-09-29,New Arrivals,Instagram,18-24,Male,Lahore,Mobile,2494,21,530.58,0,0
+2025-09-30,New Arrivals,Instagram,18-24,Male,Faisalabad,Mobile,276,3,77.22,0,0
+2025-10-01,Winter Collection,Instagram,25-34,Male,Karachi,Mobile,929,6,348.32,0,0
+2025-10-02,Retargeting,Instagram,18-24,Male,Lahore,Mobile,1482,17,324.07,1,1969
+2025-10-03,Eid Sale,Instagram,18-24,Male,Islamabad,Mobile,462,5,100.59,0,0
+2025-10-04,Winter Collection,Instagram,18-24,Male,Multan,Mobile,355,1,81.41,0,0
+2025-10-05,Retargeting,Instagram,18-24,Male,Islamabad,Desktop,509,7,86.24,0,0
+2025-10-06,New Arrivals,Instagram,25-34,Male,Multan,Mobile,257,0,44.72,0,0
+2025-10-07,Brand Awareness,Instagram,45-54,Male,Karachi,Desktop,333,2,89.16,0,0
+2025-10-08,Clearance,Instagram,25-34,Male,Karachi,Mobile,270,2,64.98,0,0
+2025-10-09,Retargeting,Instagram,25-34,Female,Lahore,Desktop,1017,14,180.4,1,1680
+2025-10-10,Eid Sale,Instagram,35-44,Female,Lahore,Tablet,405,3,86.83,0,0
+2025-10-11,Winter Collection,Instagram,25-34,Female,Faisalabad,Desktop,866,11,155.01,0,0
+2025-10-12,Winter Collection,Instagram,18-24,Female,Islamabad,Mobile,280,0,33.27,0,0
+2025-10-13,New Arrivals,Instagram,35-44,Male,Karachi,Mobile,417,1,127.7,0,0
+2025-10-14,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,373,6,83.77,0,0
+2025-10-15,Retargeting,Instagram,55+,Male,Lahore,Mobile,403,3,88.13,0,0
+2025-10-16,Eid Sale,Instagram,55+,Female,Karachi,Mobile,259,4,44.18,0,0
+2025-10-17,Brand Awareness,Instagram,18-24,Male,Multan,Mobile,727,12,130.58,0,0
+2025-10-18,Brand Awareness,Instagram,25-34,Male,Faisalabad,Desktop,221,1,51.49,0,0
+2025-10-19,Eid Sale,Instagram,18-24,Male,Karachi,Mobile,58,1,13.28,0,0
+2025-10-20,Eid Sale,Instagram,18-24,Male,Islamabad,Mobile,238,2,61.51,0,0
+2025-10-21,Winter Collection,Instagram,18-24,Female,Lahore,Mobile,242,1,44.82,0,0
+2025-10-22,New Arrivals,Instagram,25-34,Male,Multan,Mobile,267,1,49.07,0,0
+2025-10-23,Brand Awareness,Instagram,18-24,Male,Islamabad,Mobile,768,8,146.42,0,0
+2025-10-24,Eid Sale,Instagram,18-24,Male,Karachi,Mobile,946,9,153.06,0,0
+2025-10-25,Retargeting,Instagram,45-54,Male,Islamabad,Mobile,130,0,29.55,0,0
+2025-10-26,New Arrivals,Instagram,18-24,Male,Karachi,Mobile,316,1,80.14,0,0
+2025-10-27,Eid Sale,Instagram,35-44,Female,Multan,Mobile,126,1,26.37,1,1953
+2025-10-28,Winter Collection,Instagram,25-34,Male,Faisalabad,Mobile,1303,14,290.13,0,0
+2025-10-29,Winter Collection,Instagram,18-24,Male,Karachi,Mobile,1167,10,154.5,0,0
+2025-10-30,Winter Collection,Instagram,18-24,Female,Multan,Mobile,221,1,56.63,0,0
+2025-10-31,Winter Collection,Instagram,35-44,Female,Karachi,Mobile,458,3,89.84,0,0
+2025-11-01,New Arrivals,Instagram,25-34,Male,Islamabad,Desktop,353,5,62.28,0,0
+2025-11-02,Brand Awareness,Instagram,35-44,Female,Faisalabad,Mobile,656,5,164.38,0,0
+2025-11-03,New Arrivals,Instagram,45-54,Female,Karachi,Mobile,468,4,98.61,1,1945
+2025-11-04,Brand Awareness,Instagram,35-44,Female,Lahore,Mobile,458,4,76.06,0,0
+2025-11-05,Eid Sale,Instagram,25-34,Male,Faisalabad,Mobile,386,3,60.66,0,0
+2025-11-06,Eid Sale,Instagram,25-34,Female,Lahore,Mobile,162,2,39.89,0,0
+2025-11-07,Eid Sale,Instagram,45-54,Female,Islamabad,Mobile,330,2,70.96,0,0
+2025-11-08,Clearance,Instagram,45-54,Female,Karachi,Mobile,664,3,132.37,0,0
+2025-11-09,Winter Collection,Instagram,35-44,Female,Multan,Mobile,561,6,97.04,0,0
+2025-11-10,New Arrivals,Instagram,35-44,Male,Lahore,Mobile,522,4,126.31,0,0
+2025-11-11,Retargeting,Instagram,18-24,Male,Islamabad,Mobile,847,8,149.56,1,2484
+2025-11-12,Winter Collection,Instagram,18-24,Male,Karachi,Mobile,904,11,252.47,1,836
+2025-11-13,Winter Collection,Instagram,25-34,Male,Islamabad,Tablet,399,3,90.7,0,0
+2025-11-14,Clearance,Instagram,55+,Male,Lahore,Mobile,937,6,177.16,0,0
+2025-11-15,New Arrivals,Instagram,45-54,Female,Karachi,Desktop,464,5,98.05,0,0
+2025-11-16,Eid Sale,Instagram,25-34,Male,Faisalabad,Desktop,310,3,61.01,0,0
+2025-11-17,Eid Sale,Instagram,25-34,Female,Lahore,Mobile,371,4,67.02,0,0
+2025-11-18,Clearance,Instagram,25-34,Male,Lahore,Mobile,689,4,145.11,0,0
+2025-11-19,Brand Awareness,Instagram,25-34,Female,Multan,Desktop,520,5,107.18,0,0
+2025-11-20,Brand Awareness,Instagram,45-54,Female,Karachi,Mobile,186,1,45.8,0,0
+2025-11-21,New Arrivals,Instagram,18-24,Male,Lahore,Desktop,479,7,83.98,0,0
+2025-11-22,Eid Sale,Instagram,25-34,Female,Multan,Mobile,386,3,80.98,0,0
+2025-11-23,Winter Collection,Instagram,35-44,Male,Lahore,Desktop,1286,15,298.29,0,0
+2025-11-24,New Arrivals,Instagram,25-34,Female,Karachi,Desktop,326,0,67.29,0,0
+2025-11-25,Brand Awareness,Instagram,45-54,Female,Karachi,Mobile,720,7,141.36,0,0
+2025-11-26,Clearance,Instagram,25-34,Male,Karachi,Mobile,684,8,108.09,1,1757
+2025-11-27,Winter Collection,Instagram,18-24,Male,Lahore,Mobile,446,2,81.52,0,0
+2025-11-28,Retargeting,Instagram,18-24,Female,Lahore,Mobile,397,3,79.15,0,0
+2025-11-29,New Arrivals,Instagram,25-34,Female,Karachi,Mobile,525,5,96.73,1,2064
+2025-11-30,Brand Awareness,Instagram,35-44,Male,Multan,Tablet,1243,13,239.07,1,2096
+2025-12-01,New Arrivals,Instagram,25-34,Female,Karachi,Mobile,594,1,94.1,0,0
+2025-12-02,Retargeting,Instagram,18-24,Male,Faisalabad,Mobile,118,2,27.04,0,0
+2025-12-03,Eid Sale,Instagram,18-24,Male,Multan,Mobile,639,11,89.22,0,0
+2025-12-04,Clearance,Instagram,18-24,Male,Islamabad,Mobile,604,7,175.13,0,0
+2025-12-05,Winter Collection,Instagram,25-34,Male,Lahore,Desktop,596,6,93.65,0,0
+2025-12-06,New Arrivals,Instagram,18-24,Female,Lahore,Mobile,417,5,87.71,0,0
+2025-12-07,Eid Sale,Instagram,25-34,Male,Faisalabad,Mobile,830,12,258.15,0,0
+2025-12-08,Brand Awareness,Instagram,25-34,Female,Islamabad,Mobile,300,2,71.14,0,0
+2025-12-09,Eid Sale,Instagram,25-34,Female,Karachi,Mobile,2293,25,395.89,2,6663
+2025-12-10,New Arrivals,Instagram,18-24,Female,Faisalabad,Mobile,188,1,35.6,0,0
+2025-12-11,New Arrivals,Instagram,35-44,Female,Lahore,Mobile,1574,18,272.69,1,2868
+2025-12-12,Brand Awareness,Instagram,35-44,Female,Karachi,Mobile,471,4,94.7,1,2753
+2025-12-13,New Arrivals,Instagram,25-34,Male,Karachi,Mobile,187,1,39.53,0,0
+2025-12-14,Retargeting,Instagram,45-54,Male,Multan,Mobile,1027,13,228.57,0,0
+2025-12-15,New Arrivals,Instagram,35-44,Female,Islamabad,Mobile,895,8,248.43,0,0
+2025-12-16,Brand Awareness,Instagram,18-24,Female,Lahore,Mobile,126,1,27.34,0,0
+2025-12-17,Clearance,Instagram,25-34,Female,Islamabad,Mobile,2309,30,507.22,1,1544
+2025-12-18,Brand Awareness,Instagram,45-54,Female,Lahore,Mobile,459,4,75.24,0,0
+2025-12-19,Brand Awareness,Instagram,25-34,Female,Karachi,Mobile,376,5,71.51,1,1864
+2025-12-20,Retargeting,Instagram,18-24,Male,Islamabad,Mobile,1030,14,240.14,0,0
+2025-12-21,Eid Sale,Instagram,18-24,Male,Lahore,Mobile,2139,20,360.98,2,3154
+2025-12-22,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,478,6,86.66,1,2019
+2025-12-23,Clearance,Instagram,55+,Male,Multan,Mobile,326,2,72.29,0,0
+2025-12-24,Winter Collection,Instagram,45-54,Female,Lahore,Mobile,236,4,50.7,0,0
+2025-12-25,Winter Collection,Instagram,25-34,Female,Islamabad,Mobile,1062,13,234.02,0,0
+2025-12-26,Eid Sale,Instagram,25-34,Male,Karachi,Mobile,254,3,47.35,0,0
+2025-12-27,Retargeting,Instagram,55+,Female,Lahore,Mobile,771,12,128.16,0,0
+2025-12-28,Brand Awareness,Instagram,35-44,Female,Lahore,Mobile,361,9,76.95,0,0
+2025-12-29,Eid Sale,Instagram,25-34,Male,Multan,Mobile,993,10,138.18,0,0
+2025-12-30,New Arrivals,Instagram,35-44,Male,Lahore,Mobile,1023,9,184.88,0,0
+2025-12-31,Winter Collection,Instagram,45-54,Female,Multan,Mobile,214,2,58.49,0,0
+2025-01-01,Retargeting,YouTube,18-24,Female,Lahore,Tablet,3511,21,461.48,0,0
+2025-01-02,New Arrivals,YouTube,55+,Female,Faisalabad,Mobile,554,4,125.36,0,0
+2025-01-03,Clearance,YouTube,18-24,Female,Karachi,Mobile,370,2,76.34,0,0
+2025-01-04,New Arrivals,YouTube,35-44,Female,Karachi,Mobile,298,3,54.18,0,0
+2025-01-05,Brand Awareness,YouTube,18-24,Male,Lahore,Mobile,505,1,66.35,0,0
+2025-01-06,New Arrivals,YouTube,18-24,Male,Lahore,Mobile,123,0,26.33,0,0
+2025-01-07,Brand Awareness,YouTube,35-44,Male,Karachi,Mobile,939,6,128.04,0,0
+2025-01-08,New Arrivals,YouTube,45-54,Female,Lahore,Mobile,447,1,75.36,0,0
+2025-01-09,Eid Sale,YouTube,25-34,Female,Karachi,Mobile,939,8,126.42,0,0
+2025-01-10,Retargeting,YouTube,35-44,Female,Faisalabad,Mobile,1428,9,267.98,0,0
+2025-01-11,Winter Collection,YouTube,35-44,Female,Karachi,Mobile,552,4,61.12,0,0
+2025-01-12,New Arrivals,YouTube,45-54,Male,Karachi,Mobile,577,3,95.03,0,0
+2025-01-13,Clearance,YouTube,18-24,Female,Multan,Mobile,520,6,110.32,0,0
+2025-01-14,Eid Sale,YouTube,18-24,Male,Lahore,Mobile,504,2,85.63,0,0
+2025-01-15,Eid Sale,YouTube,35-44,Male,Faisalabad,Desktop,606,5,93.68,0,0
+2025-01-16,Brand Awareness,YouTube,18-24,Male,Karachi,Desktop,720,6,94.93,0,0
+2025-01-17,Retargeting,YouTube,18-24,Female,Faisalabad,Mobile,604,5,108.22,0,0
+2025-01-18,Eid Sale,YouTube,25-34,Female,Karachi,Mobile,558,3,80.24,0,0
+2025-01-19,Retargeting,YouTube,35-44,Male,Faisalabad,Mobile,374,1,78.84,0,0
+2025-01-20,Winter Collection,YouTube,25-34,Male,Karachi,Desktop,335,2,46.88,0,0
+2025-01-21,Winter Collection,YouTube,18-24,Female,Multan,Mobile,546,1,106.62,0,0
+2025-01-22,Retargeting,YouTube,45-54,Male,Multan,Mobile,663,6,93.67,0,0
+2025-01-23,Retargeting,YouTube,25-34,Male,Lahore,Mobile,529,3,81.71,0,0
+2025-01-24,Retargeting,YouTube,25-34,Male,Multan,Mobile,1469,9,184.37,0,0
+2025-01-25,Eid Sale,YouTube,55+,Female,Karachi,Tablet,669,2,135.14,0,0
+2025-01-26,Clearance,YouTube,45-54,Female,Lahore,Mobile,481,5,74.53,1,1926
+2025-01-27,New Arrivals,YouTube,25-34,Female,Faisalabad,Mobile,891,4,159.05,0,0
+2025-01-28,Winter Collection,YouTube,25-34,Female,Karachi,Mobile,339,2,62.26,0,0
+2025-01-29,Clearance,YouTube,18-24,Male,Multan,Desktop,256,1,45.53,0,0
+2025-01-30,Retargeting,YouTube,35-44,Female,Faisalabad,Mobile,2776,17,395.25,1,1847
+2025-01-31,Winter Collection,YouTube,45-54,Female,Karachi,Mobile,1017,3,157.19,0,0
+2025-02-01,Eid Sale,YouTube,45-54,Female,Faisalabad,Mobile,1038,7,192.94,0,0
+2025-02-02,Brand Awareness,YouTube,45-54,Male,Lahore,Mobile,705,4,120.16,0,0
+2025-02-03,Brand Awareness,YouTube,25-34,Female,Islamabad,Desktop,1639,8,215.01,0,0
+2025-02-04,Winter Collection,YouTube,35-44,Male,Multan,Mobile,1539,10,207.21,0,0
+2025-02-05,Retargeting,YouTube,18-24,Male,Karachi,Mobile,829,4,130.95,0,0
+2025-02-06,Eid Sale,YouTube,18-24,Female,Lahore,Tablet,531,2,82.73,0,0
+2025-02-07,Brand Awareness,YouTube,25-34,Female,Karachi,Mobile,238,1,34.58,0,0
+2025-02-08,Retargeting,YouTube,25-34,Female,Islamabad,Mobile,479,0,78.95,0,0
+2025-02-09,Eid Sale,YouTube,18-24,Male,Lahore,Mobile,145,0,22.29,0,0
+2025-02-10,Winter Collection,YouTube,35-44,Female,Islamabad,Mobile,510,2,75.31,0,0
+2025-02-11,New Arrivals,YouTube,25-34,Male,Faisalabad,Tablet,1023,4,141.63,0,0
+2025-02-12,Winter Collection,YouTube,18-24,Male,Karachi,Desktop,1291,6,184.18,0,0
+2025-02-13,Clearance,YouTube,18-24,Female,Karachi,Mobile,209,1,35.01,0,0
+2025-02-14,New Arrivals,YouTube,18-24,Female,Multan,Mobile,686,0,96.16,0,0
+2025-02-15,Winter Collection,YouTube,55+,Female,Lahore,Mobile,468,4,90.67,0,0
+2025-02-16,Clearance,YouTube,18-24,Male,Lahore,Desktop,608,7,102.55,1,3215
+2025-02-17,Eid Sale,YouTube,35-44,Male,Islamabad,Mobile,333,5,32.02,0,0
+2025-02-18,Eid Sale,YouTube,25-34,Male,Faisalabad,Mobile,691,2,130.26,0,0
+2025-02-19,Eid Sale,YouTube,25-34,Male,Faisalabad,Mobile,1000,8,211.3,1,1255
+2025-02-20,Winter Collection,YouTube,45-54,Male,Karachi,Mobile,186,2,34.13,0,0
+2025-02-21,Eid Sale,YouTube,18-24,Female,Lahore,Mobile,313,1,59.95,0,0
+2025-02-22,Brand Awareness,YouTube,18-24,Male,Karachi,Mobile,296,2,66.07,0,0
+2025-02-23,Winter Collection,YouTube,18-24,Male,Lahore,Mobile,223,0,54.77,0,0
+2025-02-24,Winter Collection,YouTube,18-24,Female,Faisalabad,Mobile,774,4,119.83,0,0
+2025-02-25,Winter Collection,YouTube,18-24,Female,Faisalabad,Desktop,1154,10,195.49,0,0
+2025-02-26,Brand Awareness,YouTube,18-24,Female,Multan,Mobile,210,2,35.28,0,0
+2025-02-27,Winter Collection,YouTube,25-34,Female,Lahore,Mobile,1233,11,207.61,0,0
+2025-02-28,New Arrivals,YouTube,25-34,Male,Multan,Mobile,352,3,55.56,0,0
+2025-03-01,Winter Collection,YouTube,25-34,Female,Karachi,Mobile,1312,6,201.85,0,0
+2025-03-02,Brand Awareness,YouTube,35-44,Female,Lahore,Mobile,1279,10,167.09,0,0
+2025-03-03,Winter Collection,YouTube,25-34,Male,Multan,Desktop,1267,9,267.0,0,0
+2025-03-04,Eid Sale,YouTube,18-24,Male,Islamabad,Mobile,324,1,66.87,0,0
+2025-03-05,Clearance,YouTube,35-44,Male,Karachi,Mobile,2180,10,364.33,0,0
+2025-03-06,Clearance,YouTube,25-34,Male,Karachi,Desktop,496,8,76.09,0,0
+2025-03-07,Winter Collection,YouTube,18-24,Female,Multan,Mobile,717,4,95.02,0,0
+2025-03-08,Winter Collection,YouTube,45-54,Male,Lahore,Tablet,732,4,111.48,0,0
+2025-03-09,New Arrivals,YouTube,55+,Male,Lahore,Mobile,778,8,111.04,0,0
+2025-03-10,New Arrivals,YouTube,55+,Male,Lahore,Mobile,1012,6,195.52,0,0
+2025-03-11,Brand Awareness,YouTube,18-24,Female,Islamabad,Mobile,2072,14,447.39,0,0
+2025-03-12,Brand Awareness,YouTube,18-24,Male,Lahore,Mobile,727,4,105.88,0,0
+2025-03-13,Clearance,YouTube,18-24,Male,Lahore,Mobile,312,0,42.45,0,0
+2025-03-14,Eid Sale,YouTube,18-24,Male,Karachi,Mobile,794,5,156.54,0,0
+2025-03-15,Clearance,YouTube,45-54,Female,Islamabad,Mobile,258,0,43.05,0,0
+2025-03-16,Retargeting,YouTube,18-24,Male,Lahore,Mobile,662,3,109.4,0,0
+2025-03-17,Eid Sale,YouTube,25-34,Male,Karachi,Desktop,278,1,59.35,0,0
+2025-03-18,Winter Collection,YouTube,35-44,Male,Islamabad,Mobile,254,3,39.24,0,0
+2025-03-19,Winter Collection,YouTube,25-34,Female,Karachi,Mobile,596,5,68.99,0,0
+2025-03-20,New Arrivals,YouTube,18-24,Male,Islamabad,Mobile,233,1,51.5,0,0
+2025-03-21,Clearance,YouTube,45-54,Female,Multan,Desktop,689,7,132.3,0,0
+2025-03-22,Eid Sale,YouTube,25-34,Male,Faisalabad,Mobile,1255,14,141.51,1,1839
+2025-03-23,New Arrivals,YouTube,25-34,Male,Faisalabad,Mobile,443,2,81.52,1,2793
+2025-03-24,Brand Awareness,YouTube,18-24,Male,Karachi,Mobile,846,6,135.14,0,0
+2025-03-25,Eid Sale,YouTube,25-34,Female,Islamabad,Desktop,486,5,72.22,0,0
+2025-03-26,Winter Collection,YouTube,45-54,Male,Lahore,Mobile,373,0,52.74,0,0
+2025-03-27,Winter Collection,YouTube,35-44,Male,Faisalabad,Desktop,5492,26,830.98,0,0
+2025-03-28,New Arrivals,YouTube,25-34,Female,Lahore,Mobile,713,5,104.16,0,0
+2025-03-29,Brand Awareness,YouTube,35-44,Female,Karachi,Tablet,1361,10,215.71,0,0
+2025-03-30,New Arrivals,YouTube,18-24,Female,Islamabad,Mobile,242,0,40.7,0,0
+2025-03-31,Brand Awareness,YouTube,55+,Male,Multan,Mobile,474,2,58.87,0,0
+2025-04-01,New Arrivals,YouTube,18-24,Female,Lahore,Mobile,326,3,48.4,1,1706
+2025-04-02,New Arrivals,YouTube,55+,Female,Islamabad,Mobile,796,6,157.26,0,0
+2025-04-03,Winter Collection,YouTube,35-44,Male,Karachi,Desktop,723,2,171.92,0,0
+2025-04-04,Retargeting,YouTube,18-24,Male,Karachi,Mobile,399,1,48.94,0,0
+2025-04-05,Clearance,YouTube,55+,Female,Lahore,Mobile,1261,7,232.49,0,0
+2025-04-06,Winter Collection,YouTube,35-44,Male,Faisalabad,Tablet,572,4,75.41,1,1653
+2025-04-07,Eid Sale,YouTube,25-34,Male,Faisalabad,Mobile,495,0,82.48,0,0
+2025-04-08,Eid Sale,YouTube,25-34,Female,Multan,Mobile,610,4,93.59,0,0
+2025-04-09,Brand Awareness,YouTube,25-34,Male,Islamabad,Tablet,323,5,64.55,0,0
+2025-04-10,New Arrivals,YouTube,18-24,Female,Faisalabad,Mobile,295,0,53.56,0,0
+2025-04-11,Retargeting,YouTube,25-34,Female,Islamabad,Mobile,1328,10,208.62,0,0
+2025-04-12,Brand Awareness,YouTube,25-34,Male,Lahore,Mobile,691,3,170.11,0,0
+2025-04-13,Winter Collection,YouTube,45-54,Female,Faisalabad,Mobile,526,6,72.4,0,0
+2025-04-14,Eid Sale,YouTube,18-24,Male,Islamabad,Mobile,748,5,92.26,0,0
+2025-04-15,Eid Sale,YouTube,25-34,Female,Karachi,Mobile,116,1,14.47,0,0
+2025-04-16,Retargeting,YouTube,25-34,Female,Faisalabad,Mobile,313,3,52.7,0,0
+2025-04-17,Eid Sale,YouTube,18-24,Female,Faisalabad,Mobile,812,1,91.88,0,0
+2025-04-18,New Arrivals,YouTube,35-44,Male,Lahore,Mobile,805,4,92.74,0,0
+2025-04-19,Eid Sale,YouTube,35-44,Male,Karachi,Desktop,477,2,55.01,0,0
+2025-04-20,Retargeting,YouTube,35-44,Male,Lahore,Mobile,307,0,59.42,0,0
+2025-04-21,New Arrivals,YouTube,45-54,Male,Lahore,Mobile,291,0,49.65,0,0
+2025-04-22,New Arrivals,YouTube,55+,Female,Islamabad,Mobile,732,2,159.09,0,0
+2025-04-23,Winter Collection,YouTube,45-54,Male,Karachi,Mobile,454,2,76.57,0,0
+2025-04-24,New Arrivals,YouTube,35-44,Female,Islamabad,Mobile,623,2,127.13,0,0
+2025-04-25,Eid Sale,YouTube,18-24,Male,Karachi,Desktop,1478,8,222.55,0,0
+2025-04-26,Retargeting,YouTube,18-24,Male,Karachi,Mobile,255,0,44.89,0,0
+2025-04-27,Brand Awareness,YouTube,25-34,Male,Islamabad,Mobile,560,4,85.49,0,0
+2025-04-28,Retargeting,YouTube,25-34,Male,Karachi,Mobile,1889,12,377.79,0,0
+2025-04-29,New Arrivals,YouTube,18-24,Male,Lahore,Mobile,466,6,102.99,0,0
+2025-04-30,Retargeting,YouTube,25-34,Male,Islamabad,Mobile,146,0,29.96,0,0
+2025-05-01,Eid Sale,YouTube,35-44,Female,Karachi,Mobile,1320,6,229.12,0,0
+2025-05-02,Clearance,YouTube,18-24,Male,Karachi,Mobile,243,1,48.33,0,0
+2025-05-03,Retargeting,YouTube,18-24,Male,Faisalabad,Mobile,770,5,140.15,0,0
+2025-05-04,Winter Collection,YouTube,25-34,Male,Lahore,Mobile,1389,8,163.78,0,0
+2025-05-05,Brand Awareness,YouTube,25-34,Female,Karachi,Desktop,998,6,195.58,0,0
+2025-05-06,Eid Sale,YouTube,25-34,Male,Karachi,Mobile,705,2,130.02,0,0
+2025-05-07,Clearance,YouTube,18-24,Male,Lahore,Mobile,348,4,61.92,0,0
+2025-05-08,Winter Collection,YouTube,18-24,Female,Islamabad,Mobile,208,1,32.41,0,0
+2025-05-09,Clearance,YouTube,18-24,Female,Lahore,Mobile,1386,8,190.07,0,0
+2025-05-10,Winter Collection,YouTube,35-44,Female,Faisalabad,Mobile,602,2,94.61,0,0
+2025-05-11,Winter Collection,YouTube,45-54,Male,Lahore,Mobile,667,2,121.89,0,0
+2025-05-12,Clearance,YouTube,45-54,Male,Faisalabad,Mobile,366,1,63.69,0,0
+2025-05-13,New Arrivals,YouTube,35-44,Male,Karachi,Desktop,433,4,78.78,0,0
+2025-05-14,Eid Sale,YouTube,18-24,Female,Karachi,Mobile,3425,20,491.58,0,0
+2025-05-15,Brand Awareness,YouTube,35-44,Female,Lahore,Mobile,495,4,83.0,0,0
+2025-05-16,Brand Awareness,YouTube,18-24,Male,Multan,Mobile,1516,11,245.65,0,0
+2025-05-17,New Arrivals,YouTube,45-54,Female,Multan,Mobile,515,3,78.65,0,0
+2025-05-18,Clearance,YouTube,35-44,Male,Karachi,Tablet,1074,9,215.84,0,0
+2025-05-19,New Arrivals,YouTube,18-24,Male,Multan,Mobile,586,4,90.34,0,0
+2025-05-20,Retargeting,YouTube,25-34,Female,Karachi,Mobile,601,4,120.92,0,0
+2025-05-21,Retargeting,YouTube,18-24,Female,Lahore,Mobile,596,9,90.87,2,5671
+2025-05-22,Retargeting,YouTube,25-34,Female,Karachi,Mobile,607,4,73.68,0,0
+2025-05-23,Winter Collection,YouTube,25-34,Male,Multan,Mobile,1805,13,263.98,1,1512
+2025-05-24,Eid Sale,YouTube,35-44,Female,Lahore,Mobile,456,5,52.18,0,0
+2025-05-25,Clearance,YouTube,25-34,Male,Lahore,Mobile,931,6,177.51,0,0
+2025-05-26,New Arrivals,YouTube,35-44,Male,Faisalabad,Mobile,348,2,50.85,0,0
+2025-05-27,Brand Awareness,YouTube,25-34,Female,Islamabad,Mobile,354,0,72.4,0,0
+2025-05-28,Brand Awareness,YouTube,18-24,Male,Multan,Desktop,596,8,120.6,0,0
+2025-05-29,New Arrivals,YouTube,25-34,Male,Faisalabad,Mobile,456,2,60.41,0,0
+2025-05-30,Winter Collection,YouTube,35-44,Female,Karachi,Mobile,590,4,86.35,0,0
+2025-05-31,Clearance,YouTube,25-34,Male,Islamabad,Mobile,937,5,122.9,0,0
+2025-06-01,Clearance,YouTube,18-24,Female,Karachi,Tablet,530,1,99.89,0,0
+2025-06-02,Clearance,YouTube,18-24,Male,Lahore,Mobile,128,2,24.12,0,0
+2025-06-03,Retargeting,YouTube,18-24,Male,Karachi,Mobile,1387,6,150.38,0,0
+2025-06-04,New Arrivals,YouTube,45-54,Female,Karachi,Desktop,513,5,92.53,0,0
+2025-06-05,New Arrivals,YouTube,25-34,Male,Islamabad,Tablet,744,4,123.25,0,0
+2025-06-06,New Arrivals,YouTube,45-54,Female,Lahore,Mobile,133,1,26.38,0,0
+2025-06-07,Brand Awareness,YouTube,25-34,Male,Lahore,Mobile,235,2,48.01,0,0
+2025-06-08,Winter Collection,YouTube,25-34,Female,Faisalabad,Desktop,824,5,120.88,0,0
+2025-06-09,Retargeting,YouTube,25-34,Male,Karachi,Mobile,280,2,42.22,0,0
+2025-06-10,New Arrivals,YouTube,25-34,Male,Lahore,Desktop,912,9,121.77,0,0
+2025-06-11,Eid Sale,YouTube,18-24,Female,Karachi,Tablet,160,0,29.8,0,0
+2025-06-12,New Arrivals,YouTube,18-24,Male,Karachi,Mobile,1129,8,187.79,0,0
+2025-06-13,Winter Collection,YouTube,45-54,Female,Karachi,Mobile,215,0,66.13,0,0
+2025-06-14,New Arrivals,YouTube,45-54,Male,Lahore,Desktop,540,7,77.36,0,0
+2025-06-15,Brand Awareness,YouTube,25-34,Female,Karachi,Mobile,671,3,117.38,0,0
+2025-06-16,Eid Sale,YouTube,25-34,Female,Multan,Mobile,247,1,55.64,0,0
+2025-06-17,New Arrivals,YouTube,18-24,Male,Karachi,Desktop,559,4,94.24,0,0
+2025-06-18,New Arrivals,YouTube,18-24,Male,Karachi,Mobile,529,2,133.14,0,0
+2025-06-19,Retargeting,YouTube,25-34,Male,Lahore,Mobile,85,1,14.27,0,0
+2025-06-20,Brand Awareness,YouTube,18-24,Female,Faisalabad,Desktop,400,0,83.89,0,0
+2025-06-21,New Arrivals,YouTube,18-24,Female,Faisalabad,Mobile,765,5,121.47,0,0
+2025-06-22,Brand Awareness,YouTube,35-44,Male,Karachi,Mobile,743,3,168.14,0,0
+2025-06-23,Winter Collection,YouTube,45-54,Female,Karachi,Mobile,357,3,68.46,0,0
+2025-06-24,Retargeting,YouTube,55+,Male,Karachi,Mobile,169,0,27.1,0,0
+2025-06-25,Retargeting,YouTube,55+,Female,Faisalabad,Mobile,2448,16,362.91,0,0
+2025-06-26,New Arrivals,YouTube,35-44,Female,Faisalabad,Mobile,1684,9,282.22,0,0
+2025-06-27,Eid Sale,YouTube,18-24,Female,Faisalabad,Mobile,667,5,118.41,0,0
+2025-06-28,Winter Collection,YouTube,25-34,Male,Lahore,Mobile,493,4,100.38,1,1388
+2025-06-29,Winter Collection,YouTube,35-44,Female,Faisalabad,Mobile,888,8,126.89,0,0
+2025-06-30,Brand Awareness,YouTube,25-34,Male,Faisalabad,Mobile,688,1,140.44,0,0
+2025-07-01,Clearance,YouTube,18-24,Female,Faisalabad,Mobile,598,2,116.42,0,0
+2025-07-02,Brand Awareness,YouTube,35-44,Female,Karachi,Desktop,91,1,17.98,0,0
+2025-07-03,Winter Collection,YouTube,35-44,Female,Islamabad,Desktop,644,2,72.04,0,0
+2025-07-04,New Arrivals,YouTube,25-34,Male,Karachi,Mobile,376,5,61.38,0,0
+2025-07-05,New Arrivals,YouTube,25-34,Male,Karachi,Mobile,400,2,72.73,0,0
+2025-07-06,Winter Collection,YouTube,18-24,Female,Karachi,Mobile,2559,10,460.01,0,0
+2025-07-07,New Arrivals,YouTube,25-34,Female,Lahore,Mobile,1007,6,130.52,0,0
+2025-07-08,New Arrivals,YouTube,25-34,Male,Karachi,Mobile,688,2,137.22,0,0
+2025-07-09,Eid Sale,YouTube,45-54,Female,Faisalabad,Mobile,471,4,43.22,0,0
+2025-07-10,Winter Collection,YouTube,18-24,Female,Islamabad,Mobile,365,1,55.18,0,0
+2025-07-11,Eid Sale,YouTube,18-24,Male,Karachi,Mobile,244,1,62.39,0,0
+2025-07-12,New Arrivals,YouTube,25-34,Female,Karachi,Mobile,1177,9,154.17,1,1289
+2025-07-13,Clearance,YouTube,25-34,Male,Lahore,Mobile,718,4,128.24,0,0
+2025-07-14,Eid Sale,YouTube,18-24,Female,Islamabad,Mobile,1024,11,179.19,0,0
+2025-07-15,Winter Collection,YouTube,25-34,Female,Faisalabad,Mobile,1084,4,185.23,0,0
+2025-07-16,Retargeting,YouTube,25-34,Female,Karachi,Mobile,462,1,80.9,0,0
+2025-07-17,Retargeting,YouTube,25-34,Male,Faisalabad,Mobile,1676,12,170.58,0,0
+2025-07-18,Winter Collection,YouTube,25-34,Female,Faisalabad,Desktop,629,6,118.74,0,0
+2025-07-19,Retargeting,YouTube,18-24,Female,Faisalabad,Desktop,339,1,72.31,0,0
+2025-07-20,Winter Collection,YouTube,45-54,Male,Islamabad,Mobile,632,5,118.24,0,0
+2025-07-21,Clearance,YouTube,25-34,Male,Multan,Mobile,233,1,40.57,0,0
+2025-07-22,New Arrivals,YouTube,35-44,Male,Lahore,Mobile,1371,9,162.36,0,0
+2025-07-23,New Arrivals,YouTube,25-34,Female,Lahore,Mobile,225,0,37.24,0,0
+2025-07-24,Clearance,YouTube,25-34,Male,Karachi,Mobile,841,4,168.26,0,0
+2025-07-25,Eid Sale,YouTube,18-24,Female,Karachi,Mobile,417,2,61.94,0,0
+2025-07-26,Eid Sale,YouTube,18-24,Male,Lahore,Mobile,264,1,64.38,0,0
+2025-07-27,Winter Collection,YouTube,35-44,Female,Lahore,Mobile,258,0,40.14,0,0
+2025-07-28,Clearance,YouTube,18-24,Male,Lahore,Mobile,305,2,62.15,0,0
+2025-07-29,Clearance,YouTube,25-34,Male,Karachi,Tablet,1736,17,314.03,0,0
+2025-07-30,Clearance,YouTube,18-24,Male,Karachi,Mobile,3387,22,400.86,0,0
+2025-07-31,Retargeting,YouTube,18-24,Female,Multan,Mobile,109,1,26.45,0,0
+2025-08-01,Eid Sale,YouTube,18-24,Male,Lahore,Mobile,671,0,110.17,0,0
+2025-08-02,Eid Sale,YouTube,25-34,Female,Karachi,Mobile,1076,10,139.54,1,1702
+2025-08-03,Brand Awareness,YouTube,18-24,Male,Karachi,Mobile,497,1,75.95,0,0
+2025-08-04,Winter Collection,YouTube,18-24,Male,Islamabad,Mobile,226,1,41.15,0,0
+2025-08-05,New Arrivals,YouTube,18-24,Male,Karachi,Mobile,1617,6,236.69,1,2185
+2025-08-06,New Arrivals,YouTube,35-44,Female,Faisalabad,Desktop,786,2,105.67,0,0
+2025-08-07,Clearance,YouTube,35-44,Male,Lahore,Mobile,965,5,156.62,0,0
+2025-08-08,Eid Sale,YouTube,45-54,Female,Lahore,Mobile,420,1,75.69,0,0
+2025-08-09,Retargeting,YouTube,18-24,Female,Karachi,Mobile,418,3,57.15,0,0
+2025-08-10,Eid Sale,YouTube,25-34,Male,Multan,Mobile,440,1,78.43,0,0
+2025-08-11,Clearance,YouTube,18-24,Male,Karachi,Mobile,1039,8,184.94,1,1423
+2025-08-12,New Arrivals,YouTube,25-34,Male,Islamabad,Desktop,370,4,59.75,0,0
+2025-08-13,New Arrivals,YouTube,35-44,Female,Lahore,Mobile,1343,5,199.7,0,0
+2025-08-14,Clearance,YouTube,55+,Male,Karachi,Mobile,1052,12,132.09,0,0
+2025-08-15,Winter Collection,YouTube,25-34,Female,Faisalabad,Tablet,633,2,78.69,0,0
+2025-08-16,Eid Sale,YouTube,25-34,Male,Karachi,Desktop,719,4,191.0,0,0
+2025-08-17,Brand Awareness,YouTube,35-44,Male,Karachi,Mobile,1576,7,240.09,0,0
+2025-08-18,New Arrivals,YouTube,18-24,Male,Islamabad,Desktop,718,3,127.95,0,0
+2025-08-19,Clearance,YouTube,25-34,Male,Faisalabad,Mobile,810,5,101.31,0,0
+2025-08-20,New Arrivals,YouTube,25-34,Male,Lahore,Mobile,491,1,70.93,0,0
+2025-08-21,Retargeting,YouTube,25-34,Female,Karachi,Mobile,252,0,41.51,0,0
+2025-08-22,New Arrivals,YouTube,55+,Male,Islamabad,Desktop,540,5,94.9,0,0
+2025-08-23,Eid Sale,YouTube,18-24,Male,Karachi,Mobile,1760,10,277.48,0,0
+2025-08-24,Clearance,YouTube,35-44,Female,Karachi,Desktop,623,7,77.79,0,0
+2025-08-25,Eid Sale,YouTube,18-24,Female,Islamabad,Desktop,622,3,82.61,0,0
+2025-08-26,Retargeting,YouTube,25-34,Male,Karachi,Tablet,430,6,105.47,1,1967
+2025-08-27,Clearance,YouTube,35-44,Male,Lahore,Mobile,269,1,61.17,0,0
+2025-08-28,Brand Awareness,YouTube,18-24,Female,Karachi,Mobile,301,2,48.65,0,0
+2025-08-29,Clearance,YouTube,45-54,Male,Karachi,Mobile,844,5,142.74,0,0
+2025-08-30,Winter Collection,YouTube,18-24,Female,Multan,Mobile,342,0,63.39,0,0
+2025-08-31,New Arrivals,YouTube,55+,Female,Islamabad,Mobile,783,5,99.93,0,0
+2025-09-01,Retargeting,YouTube,35-44,Male,Islamabad,Mobile,496,2,57.4,0,0
+2025-09-02,Clearance,YouTube,18-24,Male,Islamabad,Mobile,386,1,67.93,0,0
+2025-09-03,Winter Collection,YouTube,18-24,Male,Faisalabad,Mobile,455,1,79.29,0,0
+2025-09-04,Clearance,YouTube,35-44,Male,Multan,Tablet,559,4,66.2,0,0
+2025-09-05,Brand Awareness,YouTube,45-54,Female,Karachi,Desktop,349,1,54.03,0,0
+2025-09-06,Clearance,YouTube,25-34,Female,Lahore,Mobile,216,2,32.34,0,0
+2025-09-07,Winter Collection,YouTube,45-54,Male,Karachi,Mobile,462,2,71.7,0,0
+2025-09-08,Brand Awareness,YouTube,18-24,Male,Islamabad,Mobile,2417,14,406.61,1,2306
+2025-09-09,Retargeting,YouTube,18-24,Female,Lahore,Mobile,999,8,114.96,0,0
+2025-09-10,Brand Awareness,YouTube,35-44,Male,Lahore,Mobile,1744,6,249.25,0,0
+2025-09-11,Eid Sale,YouTube,18-24,Female,Lahore,Mobile,1228,8,227.99,0,0
+2025-09-12,Winter Collection,YouTube,18-24,Male,Lahore,Mobile,538,2,95.54,1,1664
+2025-09-13,Retargeting,YouTube,45-54,Male,Islamabad,Mobile,148,2,28.07,0,0
+2025-09-14,Winter Collection,YouTube,25-34,Female,Islamabad,Desktop,1076,5,146.2,0,0
+2025-09-15,Eid Sale,YouTube,45-54,Male,Islamabad,Mobile,875,6,208.62,0,0
+2025-09-16,Clearance,YouTube,25-34,Male,Faisalabad,Mobile,983,7,132.15,0,0
+2025-09-17,Retargeting,YouTube,18-24,Female,Islamabad,Mobile,474,4,76.52,0,0
+2025-09-18,Clearance,YouTube,18-24,Female,Karachi,Mobile,526,6,92.57,1,2436
+2025-09-19,Winter Collection,YouTube,25-34,Female,Lahore,Mobile,428,2,86.26,0,0
+2025-09-20,New Arrivals,YouTube,18-24,Female,Karachi,Mobile,478,2,90.17,0,0
+2025-09-21,Eid Sale,YouTube,18-24,Male,Lahore,Mobile,678,6,115.59,0,0
+2025-09-22,New Arrivals,YouTube,35-44,Male,Lahore,Mobile,212,0,33.13,0,0
+2025-09-23,Brand Awareness,YouTube,18-24,Male,Islamabad,Mobile,1193,12,173.81,0,0
+2025-09-24,Eid Sale,YouTube,18-24,Female,Karachi,Mobile,478,10,75.56,1,1842
+2025-09-25,Winter Collection,YouTube,25-34,Female,Multan,Desktop,1883,17,353.31,1,2272
+2025-09-26,Eid Sale,YouTube,18-24,Male,Karachi,Mobile,370,1,66.01,0,0
+2025-09-27,Winter Collection,YouTube,45-54,Male,Lahore,Mobile,539,5,67.04,0,0
